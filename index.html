@@ -130,21 +130,26 @@ header{
   min-height:calc(100vh - 70px);
   display:flex;
   align-items:center;
+  justify-content:center;
   text-align:center;
+  padding:48px 0 56px;
+  overflow:hidden;
   background:
     radial-gradient(ellipse at center,#123b2d 0%,transparent 65%),
     linear-gradient(#0b1913,#07110d);
 }
 
 .hero-inner{
-  max-width:800px;
-  margin:auto;
-  padding:55px 0;
+  width:100%;
+  max-width:650px;
+  margin:0 auto;
+  padding:12px 20px;
 }
 
 .bism{
-  font-size:24px;
-  margin-bottom:22px;
+  font-size:clamp(17px,3vw,21px);
+  margin:0 0 24px;
+  line-height:1.8;
 }
 
 .eyebrow{
@@ -154,16 +159,23 @@ header{
 }
 
 .hero-title{
+  display:block;
+  width:100%;
+  max-width:100%;
   font-family:IranNastaliq,serif;
-  font-size:clamp(42px,8vw,76px);
-  line-height:1.8;
+  font-size:clamp(32px,5.2vw,48px);
+  line-height:1.9;
   color:#e8d7a8;
-  margin:12px auto 18px;
-  text-shadow:0 4px 24px #0008;
+  margin:0 auto 14px;
+  padding:0 6px;
+  overflow-wrap:normal;
+  text-wrap:balance;
+  text-shadow:0 3px 16px #0007;
 }
 
 .pill{
   display:inline-block;
+  margin:0 auto;
   border:1px solid #d5b46a99;
   border-radius:8px;
   padding:7px 24px;
@@ -174,10 +186,14 @@ header{
 }
 
 .hero p{
-  max-width:680px;
-  margin:20px auto 25px;
-  color:#e5eee8;
-  font-size:14px;
+  width:100%;
+  max-width:470px;
+  margin:18px auto 24px;
+  padding:0 8px;
+  color:#dce7df;
+  font-size:13px;
+  line-height:2;
+  text-align:center;
 }
 
 .btn{
@@ -283,6 +299,7 @@ section{padding:70px 0}
   border-radius:14px;
   font-size:14px;
 }
+
 .noor-acts{
   max-width:790px;
   margin:22px auto 0;
@@ -290,14 +307,27 @@ section{padding:70px 0}
   grid-template-columns:repeat(2,1fr);
   gap:12px;
 }
+
 .noor-act{
   padding:16px 18px;
   border:1px solid #07966b35;
   border-radius:12px;
   background:linear-gradient(145deg,#142b20,#101b15);
 }
-.noor-act strong{display:block;color:#27c995;font-size:14px}
-.noor-act span{display:block;color:var(--muted);font-size:12px;margin-top:3px}
+
+.noor-act strong{
+  display:block;
+  color:#27c995;
+  font-size:14px
+}
+
+.noor-act span{
+  display:block;
+  color:var(--muted);
+  font-size:12px;
+  margin-top:3px
+}
+
 .noor-dua{
   margin:24px auto 0;
   text-align:center;
@@ -305,7 +335,11 @@ section{padding:70px 0}
   font-size:22px;
   direction:rtl;
 }
-@media(max-width:560px){.noor-acts{grid-template-columns:1fr}.noor-intro{padding:15px;font-size:13px}}
+
+@media(max-width:560px){
+  .noor-acts{grid-template-columns:1fr}
+  .noor-intro{padding:15px;font-size:13px}
+}
 
 .small-btn{
   min-height:44px;
@@ -868,6 +902,14 @@ footer strong{color:white}
 }
 
 @media(max-width:560px){
+  .hero{min-height:calc(100svh - 70px);padding:34px 0 42px}
+  .hero-inner{padding:8px 14px;max-width:100%}
+  .bism{font-size:17px;margin-bottom:18px}
+  .hero-title{font-size:clamp(29px,8.2vw,40px);line-height:1.95;max-width:100%;margin-bottom:12px}
+  .pill{font-size:12px;padding:6px 20px}
+  .hero p{font-size:12px;line-height:2;max-width:360px;margin:14px auto 20px;padding:0 8px}
+  .hero-actions{gap:8px}
+  .hero-actions .btn{font-size:12px;padding:8px 14px}
   section{padding:52px 0}
   .section-head h2{font-size:24px}
 
@@ -1062,12 +1104,8 @@ footer strong{color:white}
     <div class="pill">تأسیس ۱۴۰۴</div>
 
     <p>
-      اینجا گرد هم می‌آییم تا در پناه یاد اهل‌بیت علیهم‌السلام،
-      دل‌هایمان را به چراغ محبت روشن کنیم؛ به امید طلوع خورشید عدالت،
-      حضرت مهدی موعود عجل‌الله تعالی فرجه‌الشریف.
-      در آستانه نیمه‌شعبان، میلاد فرخنده امام زمان (عج) را گرامی می‌داریم
-      و با دل‌هایی سرشار از امید، عهد می‌بندیم که در مسیر انتظار،
-      مهربانی، معرفت و نیکی گام برداریم.
+      محفلی برای یاد اهل‌بیت (ع)، تجدید عهد با امام زمان (عج)
+      و گام برداشتن در مسیر محبت، معرفت و انتظار.
     </p>
 
     <div class="hero-actions">
@@ -1372,6 +1410,7 @@ const madahiTracks = [
   { title: 'عهدی با مهدی', src: 'assets/Ahd_Ba_Mahdi.mp3' },
   { title: 'بی‌قرار', src: 'assets/Bi_Gharar.mp3' }
 ];
+
 let madahiIndex = 0;
 
 function loadMadahi(index, autoplay=false){
