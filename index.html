@@ -124,7 +124,6 @@ header{
 .mobile-links.open{display:flex}
 .mobile-links a{padding:10px;font-size:14px}
 
-
 /* صفحه اصلی */
 
 .hero{
@@ -268,6 +267,59 @@ section{padding:70px 0}
   flex-wrap:wrap;
 }
 
+.noor-intro{
+  max-width:790px;
+  margin:0 auto 22px;
+  padding:18px 22px;
+  text-align:center;
+  color:#dcebe2;
+  background:#07966b12;
+  border:1px solid #07966b35;
+  border-radius:14px;
+  font-size:14px;
+}
+
+.noor-acts{
+  max-width:790px;
+  margin:22px auto 0;
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:12px;
+}
+
+.noor-act{
+  padding:16px 18px;
+  border:1px solid #07966b35;
+  border-radius:12px;
+  background:linear-gradient(145deg,#142b20,#101b15);
+}
+
+.noor-act strong{
+  display:block;
+  color:#27c995;
+  font-size:14px;
+}
+
+.noor-act span{
+  display:block;
+  color:var(--muted);
+  font-size:12px;
+  margin-top:3px;
+}
+
+.noor-dua{
+  margin:24px auto 0;
+  text-align:center;
+  color:#d5b46a;
+  font-size:22px;
+  direction:rtl;
+}
+
+@media(max-width:560px){
+  .noor-acts{grid-template-columns:1fr}
+  .noor-intro{padding:15px;font-size:13px}
+}
+
 .small-btn{
   min-height:44px;
   padding:8px 18px;
@@ -275,56 +327,6 @@ section{padding:70px 0}
   border:1px solid #07966b50;
   background:#ffffff0a;
   color:white;
-}
-
-.noor-intro{
-  max-width:760px;
-  margin:0 auto 25px;
-  text-align:center;
-  color:#d9e7df;
-  font-size:14px;
-}
-.noor-acts{
-  display:grid;
-  grid-template-columns:repeat(4,1fr);
-  gap:12px;
-  margin:25px auto 0;
-}
-.noor-act{
-  padding:18px 13px;
-  text-align:center;
-  border:1px solid #07966b38;
-  border-radius:13px;
-  background:linear-gradient(145deg,#142b20,#101b15);
-}
-.noor-act .act-icon{
-  display:block;
-  font-size:25px;
-  margin-bottom:7px;
-}
-.noor-act h3{
-  margin:0 0 5px;
-  color:#39d5a3;
-  font-size:14px;
-}
-.noor-act p{
-  margin:0;
-  color:#c8d2cc;
-  font-size:12px;
-}
-.noor-dua{
-  max-width:790px;
-  margin:20px auto 0;
-  padding:18px 22px;
-  text-align:center;
-  color:#e8d8ad;
-  border:1px solid #d5b46a45;
-  border-radius:13px;
-  background:#d5b46a0b;
-  font-size:15px;
-}
-@media(max-width:700px){
-  .noor-acts{grid-template-columns:repeat(2,1fr)}
 }
 
 /* مراسم */
@@ -1052,7 +1054,6 @@ footer strong{color:white}
   </nav>
 </header>
 
-
 <main>
 
 <!-- صفحه اصلی -->
@@ -1090,78 +1091,46 @@ footer strong{color:white}
   </div>
 </section>
 
-<!-- نور هدایت؛ ویژه میلاد امام زمان (عج) -->
+<!-- نور هدایت -->
 
 <section class="light" id="noor">
   <div class="wrap">
 
     <div class="section-head">
-      <div class="over">THE LIGHT OF HOPE</div>
+      <div class="over">LIGHT OF GUIDANCE</div>
       <h2>نور هدایت</h2>
-      <p>به یاد حضرت ولی‌عصر، امام مهدی موعود (عج)</p>
+      <p>در پرتو آیات قرآن و کلام اهل‌بیت (ع)</p>
     </div>
 
-  
-<div class="hadith-card">
-      <div class="hadith-label" id="hadith-type">بشارت پیامبر اکرم (ص) درباره امام مهدی (عج)</div>
+    <div class="noor-intro">
+      نیمه‌شعبان، یادآور میلاد امید و وعده روشن الهی است؛
+      روزی برای تازه‌کردن عهد با امام زمان (عج) و قدم برداشتن
+      در مسیر ایمان، مهربانی و آمادگی برای ظهور.
+    </div>
 
-      <div class="arabic" id="hadith-ar">
-        لَوْ لَمْ يَبْقَ مِنَ الدُّنْيَا إِلَّا يَوْمٌ...
-      </div>
-
+    <div class="hadith-card">
+      <div class="hadith-label" id="hadith-type">حدیثی درباره انتظار فرج</div>
+      <div class="arabic" id="hadith-ar">أَفْضَلُ أَعْمَالِ أُمَّتِي انْتِظَارُ الْفَرَجِ</div>
       <div class="translation" id="hadith-fa">
-        اگر از عمر دنیا جز یک روز باقی نمانده باشد، خداوند آن روز را چنان طولانی می‌کند
-        تا مردی از خاندان من قیام کند و زمین را آکنده از عدل و داد سازد.
+        برترین اعمال امت من، انتظار فرج است.
       </div>
-
       <div class="source" id="hadith-source">
-        منبع: کمال‌الدین و تمام‌النعمة، شیخ صدوق
+        منبع: بحارالأنوار، جلد ۵۲ (نقل روایت)
       </div>
-
       <div class="hadith-actions">
-        <button class="small-btn" id="prev" type="button">مطلب قبلی</button>
-        <button class="btn" id="next" type="button">نور بعدی ✦</button>
+        <button class="small-btn" id="prev">مطلب قبلی</button>
+        <button class="btn" id="next">نور بعدی ✦</button>
       </div>
-    </div>
-
-    <div class="section-head" style="margin:38px 0 18px">
-      <div class="over">Mid-Sha’ban</div>
-      <h2 style="font-size:23px">چند عمل سفارش‌شده در شب نیمه‌شعبان</h2>
-      <p>فرصتی برای دعا، عبادت و تازه‌کردن عهد با امام زمان (عج)</p>
     </div>
 
     <div class="noor-acts">
-      <div class="noor-act">
-        <span class="act-icon">🌙</span>
-        <h3>احیای شب</h3>
-        <p>بیدارماندن به اندازه توان، برای نماز، قرآن و دعا</p>
-      </div>
-
-      <div class="noor-act">
-        <span class="act-icon">🤲</span>
-        <h3>دعا برای فرج</h3>
-        <p>دعا و طلب تعجیل در فرج حضرت ولی‌عصر (عج)</p>
-      </div>
-
-      <div class="noor-act">
-        <span class="act-icon">🕋</span>
-        <h3>زیارت امام حسین (ع)</h3>
-        <p>خواندن زیارت امام حسین (ع)، از نزدیک یا از راه دور</p>
-      </div>
-
-      <div class="noor-act">
-        <span class="act-icon">💧</span>
-        <h3>غسل و طهارت</h3>
-        <p>انجام غسل شب نیمه‌شعبان به نیت قربت</p>
-      </div>
+      <div class="noor-act"><strong>احیای شب نیمه‌شعبان</strong><span>با دعا، عبادت و یاد خدا</span></div>
+      <div class="noor-act"><strong>دعای فرج</strong><span>تجدید عهد و دعا برای ظهور</span></div>
+      <div class="noor-act"><strong>زیارت امام حسین (ع)</strong><span>از راه دور یا نزدیک</span></div>
+      <div class="noor-act"><strong>غسل و استغفار</strong><span>برای آغاز این شب پرفضیلت با طهارت</span></div>
     </div>
 
-    <div class="noor-dua">
-      اَللّهُمَّ عَجِّلْ لِوَلِیِّکَ الْفَرَج
-      <br>
-      خدایا، در فرج ولیّ خود تعجیل فرما.
-    </div>
-
+    <div class="noor-dua">اللَّهُمَّ عَجِّلْ لِوَلِيِّكَ الْفَرَج</div>
   </div>
 </section>
 
@@ -1172,7 +1141,7 @@ footer strong{color:white}
 
     <div class="section-head">
       <div class="over">GATHERINGS & ARCHIVE</div>
-      <h2>مراسم ها</h2>
+      <h2>مراسم عزاداری</h2>
       <p>گزارش‌ها، صوت‌ها و تصاویر مجالس هیئت انصارالمهدی</p>
     </div>
 
@@ -1299,9 +1268,9 @@ footer strong{color:white}
           <div class="back-title">Dey Bank | بانک دی</div>
           <div class="back-magnetic"></div>
 
-       <div class="back-signature">
-  جهت برپایی مجلس مهدوی
-</div>
+          <div class="back-signature">
+            جهت برپایی مجالس مهدوی
+          </div>
 
           <div class="back-description">
             کارت بانکی بانک دی
@@ -1381,38 +1350,17 @@ footer strong{color:white}
 
 <!-- پخش‌کننده شناور مداحی -->
 
-<div class="madahi-player"
-  aria-label="پخش مداحی این روزا می‌گذره علی">
-
+<div class="madahi-player" aria-label="پخش مداحی‌های هیئت">
   <div class="madahi-controls">
-
-    <button class="madahi-btn"
-      id="madahi-prev"
-      type="button"
-      aria-label="ابتدای مداحی"
-      title="از ابتدا">|◀</button>
-
-    <button class="madahi-btn play"
-      id="madahi-play"
-      type="button"
-      aria-label="پخش"
-      title="پخش">▶</button>
-
-    <button class="madahi-btn"
-      id="madahi-next"
-      type="button"
-      aria-label="پایان مداحی"
-      title="رفتن به پایان">▶|</button>
-
+    <button class="madahi-btn" id="madahi-prev" type="button" aria-label="مداحی قبلی" title="مداحی قبلی">|◀</button>
+    <button class="madahi-btn play" id="madahi-play" type="button" aria-label="پخش" title="پخش">▶</button>
+    <button class="madahi-btn" id="madahi-next" type="button" aria-label="مداحی بعدی" title="مداحی بعدی">▶|</button>
   </div>
-
-  <div class="madahi-title">این روزا می‌گذره علی</div>
-
+  <div class="madahi-title" id="madahi-title">عهدی با مهدی</div>
   <audio id="madahi-audio" preload="metadata">
-    <source src="assets/In-Rooza-Migzare-Ali.mp3" type="audio/mpeg">
+    <source src="assets/Ahd_Ba_Mahdi.mp3" type="audio/mpeg">
     مرورگر شما از پخش صوت پشتیبانی نمی‌کند.
   </audio>
-
 </div>
 
 <!-- نمایش تصویر بزرگ -->
@@ -1431,6 +1379,29 @@ const madahiAudio = document.getElementById('madahi-audio');
 const madahiPlay = document.getElementById('madahi-play');
 const madahiPrev = document.getElementById('madahi-prev');
 const madahiNext = document.getElementById('madahi-next');
+const madahiTitle = document.getElementById('madahi-title');
+
+const madahiTracks = [
+  { title: 'عهدی با مهدی', src: 'assets/Ahd_Ba_Mahdi.mp3' },
+  { title: 'بی‌قرار', src: 'assets/Bi_Gharar.mp3' }
+];
+
+let madahiIndex = 0;
+
+function loadMadahi(index, autoplay=false){
+  madahiIndex = (index + madahiTracks.length) % madahiTracks.length;
+
+  madahiAudio.pause();
+  madahiAudio.src = madahiTracks[madahiIndex].src;
+  madahiAudio.load();
+
+  madahiTitle.textContent = madahiTracks[madahiIndex].title;
+  updateMadahiButton();
+
+  if(autoplay){
+    madahiAudio.play().catch(()=>{});
+  }
+}
 
 function updateMadahiButton(){
   const playing = !madahiAudio.paused;
@@ -1441,15 +1412,12 @@ function updateMadahiButton(){
 }
 
 madahiPlay.addEventListener('click', async () => {
-
   if(madahiAudio.paused){
-
     try{
       await madahiAudio.play();
     }catch(error){
       madahiPlay.title = 'پخش فایل ممکن نشد';
     }
-
   }else{
     madahiAudio.pause();
   }
@@ -1458,22 +1426,19 @@ madahiPlay.addEventListener('click', async () => {
 });
 
 madahiPrev.addEventListener('click', () => {
-  madahiAudio.currentTime = 0;
-
-  if(madahiAudio.paused){
-    madahiAudio.play().catch(()=>{});
-  }
+  loadMadahi(madahiIndex - 1, true);
 });
 
 madahiNext.addEventListener('click', () => {
-  if(Number.isFinite(madahiAudio.duration)){
-    madahiAudio.currentTime = madahiAudio.duration;
-  }
+  loadMadahi(madahiIndex + 1, true);
 });
 
 madahiAudio.addEventListener('play', updateMadahiButton);
 madahiAudio.addEventListener('pause', updateMadahiButton);
-madahiAudio.addEventListener('ended', updateMadahiButton);
+
+madahiAudio.addEventListener('ended', () => {
+  loadMadahi(madahiIndex + 1, true);
+});
 
 
 /* منوی موبایل */
@@ -1506,28 +1471,24 @@ mobileLinks.querySelectorAll('a').forEach(link=>{
 /* نور هدایت */
 
 const items=[
-
   {
-    type:"بشارت پیامبر اکرم (ص) درباره امام مهدی (عج)",
-    ar:"لَوْ لَمْ يَبْقَ مِنَ الدُّنْيَا إِلَّا يَوْمٌ...",
-    fa:"اگر از عمر دنیا جز یک روز باقی نمانده باشد، خداوند آن روز را چنان طولانی می‌کند تا مردی از خاندان من قیام کند و زمین را آکنده از عدل و داد سازد.",
-    src:"کمال‌الدین و تمام‌النعمة، شیخ صدوق"
+    type:"حدیثی درباره انتظار فرج",
+    ar:"أَفْضَلُ أَعْمَالِ أُمَّتِي انْتِظَارُ الْفَرَجِ",
+    fa:"برترین اعمال امت من، انتظار فرج است.",
+    src:"بحارالأنوار، جلد ۵۲ (نقل روایت)"
   },
-
   {
-    type:"حدیثی درباره امید به ظهور",
-    ar:"يَمْلَأُ الْأَرْضَ قِسْطًا وَعَدْلًا كَمَا مُلِئَتْ ظُلْمًا وَجَوْرًا",
-    fa:"زمین را سرشار از عدل و داد می‌کند، همان‌گونه که از ظلم و ستم پر شده باشد.",
-    src:"مضمون روایت‌های مربوط به قیام حضرت مهدی (عج)"
+    type:"آیه‌ای درباره وعده الهی",
+    ar:"وَنُرِيدُ أَنْ نَمُنَّ عَلَى الَّذِينَ اسْتُضْعِفُوا فِي الْأَرْضِ",
+    fa:"و اراده کرده‌ایم بر کسانی که در زمین ناتوان شمرده شده‌اند، منت نهیم.",
+    src:"سوره قصص، آیه ۵"
   },
-
   {
-    type:"یادآوری وظیفه منتظران",
-    ar:"اَللّهُمَّ عَجِّلْ لِوَلِيِّكَ الْفَرَج",
-    fa:"خدایا، در فرج ولیّ خود تعجیل فرما؛ و ما را از یاران و زمینه‌سازان ظهورش قرار بده.",
+    type:"یادآوری عهد با امام زمان (عج)",
+    ar:"اللَّهُمَّ عَجِّلْ لِوَلِيِّكَ الْفَرَجَ",
+    fa:"خدایا، در فرج ولیّ خود تعجیل فرما.",
     src:"دعای فرج"
   }
-
 ];
 
 let index=0;
