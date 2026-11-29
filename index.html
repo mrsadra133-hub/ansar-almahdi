@@ -124,78 +124,6 @@ header{
 .mobile-links.open{display:flex}
 .mobile-links a{padding:10px;font-size:14px}
 
-/* چراغانی جشن */
-
-.birthday-lights{
-  width:100%;
-  height:150px;
-  position:relative;
-  overflow:hidden;
-  margin:0 auto 8px;
-  background:transparent;
-  direction:ltr;
-  z-index:2;
-}
-
-.birthday-lights svg{
-  display:block;
-  width:100%;
-  height:100%;
-  overflow:hidden;
-}
-
-.birthday-lights .wire{
-  fill:none;
-  stroke:#b9a77c;
-  stroke-width:2.2;
-  stroke-linecap:round;
-  filter:drop-shadow(0 1px 2px #d5b46a55);
-}
-
-.birthday-lights .socket{
-  fill:#c6b88e;
-  stroke:#746747;
-  stroke-width:.8;
-}
-
-.birthday-lights .bulb-glass{
-  stroke:rgba(255,255,255,.7);
-  stroke-width:1;
-  filter:url(#partyGlow);
-  animation:partyTwinkle 1.9s ease-in-out infinite alternate;
-}
-
-.birthday-lights .bulb:nth-of-type(3n) .bulb-glass{
-  animation-delay:.45s;
-}
-
-.birthday-lights .bulb:nth-of-type(3n + 1) .bulb-glass{
-  animation-delay:.9s;
-}
-
-@keyframes partyTwinkle{
-  from{
-    opacity:.72;
-    filter:url(#partyGlow) brightness(.85);
-  }
-  to{
-    opacity:1;
-    filter:url(#partyGlow) brightness(1.35);
-  }
-}
-
-@media(max-width:600px){
-  .birthday-lights{
-    height:128px;
-    margin-bottom:2px;
-  }
-}
-
-@media(prefers-reduced-motion:reduce){
-  .birthday-lights .bulb-glass{
-    animation:none;
-  }
-}
 
 /* صفحه اصلی */
 
@@ -347,6 +275,56 @@ section{padding:70px 0}
   border:1px solid #07966b50;
   background:#ffffff0a;
   color:white;
+}
+
+.noor-intro{
+  max-width:760px;
+  margin:0 auto 25px;
+  text-align:center;
+  color:#d9e7df;
+  font-size:14px;
+}
+.noor-acts{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:12px;
+  margin:25px auto 0;
+}
+.noor-act{
+  padding:18px 13px;
+  text-align:center;
+  border:1px solid #07966b38;
+  border-radius:13px;
+  background:linear-gradient(145deg,#142b20,#101b15);
+}
+.noor-act .act-icon{
+  display:block;
+  font-size:25px;
+  margin-bottom:7px;
+}
+.noor-act h3{
+  margin:0 0 5px;
+  color:#39d5a3;
+  font-size:14px;
+}
+.noor-act p{
+  margin:0;
+  color:#c8d2cc;
+  font-size:12px;
+}
+.noor-dua{
+  max-width:790px;
+  margin:20px auto 0;
+  padding:18px 22px;
+  text-align:center;
+  color:#e8d8ad;
+  border:1px solid #d5b46a45;
+  border-radius:13px;
+  background:#d5b46a0b;
+  font-size:15px;
+}
+@media(max-width:700px){
+  .noor-acts{grid-template-columns:repeat(2,1fr)}
 }
 
 /* مراسم */
@@ -1074,123 +1052,6 @@ footer strong{color:white}
   </nav>
 </header>
 
-<!-- چراغانی جشن؛ دقیقاً زیر هدر -->
-
-<div class="birthday-lights" aria-label="چراغانی جشن" role="img">
-
-<svg viewBox="0 0 700 150"
-     preserveAspectRatio="none"
-     xmlns="http://www.w3.org/2000/svg">
-
-  <defs>
-    <filter id="partyGlow"
-      x="-180%" y="-180%" width="460%" height="460%">
-      <feGaussianBlur stdDeviation="5" result="glow"/>
-      <feMerge>
-        <feMergeNode in="glow"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
-
-    <linearGradient id="glassGreen" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#eafff4"/>
-      <stop offset=".35" stop-color="#43e7a2"/>
-      <stop offset="1" stop-color="#078b55"/>
-    </linearGradient>
-
-    <linearGradient id="glassRed" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#fff0f3"/>
-      <stop offset=".35" stop-color="#ff6680"/>
-      <stop offset="1" stop-color="#c4143c"/>
-    </linearGradient>
-
-    <linearGradient id="glassGold" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#fffbe0"/>
-      <stop offset=".35" stop-color="#ffe18a"/>
-      <stop offset="1" stop-color="#c38a20"/>
-    </linearGradient>
-
-    <linearGradient id="glassBlue" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#e9f7ff"/>
-      <stop offset=".35" stop-color="#65caff"/>
-      <stop offset="1" stop-color="#1766c7"/>
-    </linearGradient>
-
-    <linearGradient id="glassWhite" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#fff"/>
-      <stop offset=".55" stop-color="#f5f3df"/>
-      <stop offset="1" stop-color="#c9c6a9"/>
-    </linearGradient>
-  </defs>
-
-  <path class="wire" d="M-15 10 Q170 82 350 66 T715 12"/>
-  <path class="wire" d="M-15 32 Q170 112 350 98 T715 32"/>
-  <path class="wire" d="M-15 53 Q170 137 350 124 T715 53"/>
-
-  <g class="bulb">
-    <path class="socket" d="M66 35v7h9v-7z"/>
-    <path class="bulb-glass" fill="url(#glassGreen)"
-      d="M70.5 42c-8 0-12 8-9 16l5 8h8l5-8c3-8-1-16-9-16z"/>
-
-    <path class="socket" d="M205 65v7h9v-7z"/>
-    <path class="bulb-glass" fill="url(#glassGold)"
-      d="M209.5 72c-8 0-12 8-9 16l5 8h8l5-8c3-8-1-16-9-16z"/>
-
-    <path class="socket" d="M344 65v7h9v-7z"/>
-    <path class="bulb-glass" fill="url(#glassRed)"
-      d="M348.5 72c-8 0-12 8-9 16l5 8h8l5-8c3-8-1-16-9-16z"/>
-
-    <path class="socket" d="M485 49v7h9v-7z"/>
-    <path class="bulb-glass" fill="url(#glassBlue)"
-      d="M489.5 56c-8 0-12 8-9 16l5 8h8l5-8c3-8-1-16-9-16z"/>
-
-    <path class="socket" d="M625 20v7h9v-7z"/>
-    <path class="bulb-glass" fill="url(#glassWhite)"
-      d="M629.5 27c-8 0-12 8-9 16l5 8h8l5-8c3-8-1-16-9-16z"/>
-  </g>
-
-  <g class="bulb">
-    <path class="socket" d="M125 69v7h9v-7z"/>
-    <path class="bulb-glass" fill="url(#glassRed)"
-      d="M129.5 76c-8 0-12 8-9 16l5 8h8l5-8c3-8-1-16-9-16z"/>
-
-    <path class="socket" d="M270 99v7h9v-7z"/>
-    <path class="bulb-glass" fill="url(#glassWhite)"
-      d="M274.5 106c-8 0-12 8-9 16l5 8h8l5-8c3-8-1-16-9-16z"/>
-
-    <path class="socket" d="M420 94v7h9v-7z"/>
-    <path class="bulb-glass" fill="url(#glassGreen)"
-      d="M424.5 101c-8 0-12 8-9 16l5 8h8l5-8c3-8-1-16-9-16z"/>
-
-    <path class="socket" d="M565 65v7h9v-7z"/>
-    <path class="bulb-glass" fill="url(#glassGold)"
-      d="M569.5 72c-8 0-12 8-9 16l5 8h8l5-8c3-8-1-16-9-16z"/>
-  </g>
-
-  <g class="bulb">
-    <path class="socket" d="M35 61v7h9v-7z"/>
-    <path class="bulb-glass" fill="url(#glassBlue)"
-      d="M39.5 68c-8 0-12 8-9 16l5 8h8l5-8c3-8-1-16-9-16z"/>
-
-    <path class="socket" d="M175 104v7h9v-7z"/>
-    <path class="bulb-glass" fill="url(#glassGreen)"
-      d="M179.5 111c-8 0-12 8-9 16l5 8h8l5-8c3-8-1-16-9-16z"/>
-
-    <path class="socket" d="M350 119v7h9v-7z"/>
-    <path class="bulb-glass" fill="url(#glassGold)"
-      d="M354.5 126c-8 0-12 8-9 16l5 8h8l5-8c3-8-1-16-9-16z"/>
-
-    <path class="socket" d="M520 98v7h9v-7z"/>
-    <path class="bulb-glass" fill="url(#glassRed)"
-      d="M524.5 105c-8 0-12 8-9 16l5 8h8l5-8c3-8-1-16-9-16z"/>
-
-    <path class="socket" d="M675 59v7h9v-7z"/>
-    <path class="bulb-glass" fill="url(#glassWhite)"
-      d="M679.5 66c-8 0-12 8-9 16l5 8h8l5-8c3-8-1-16-9-16z"/>
-  </g>
-
-</svg>
-</div>
 
 <main>
 
@@ -1229,41 +1090,83 @@ footer strong{color:white}
   </div>
 </section>
 
-<!-- نور هدایت -->
+<!-- نور هدایت؛ ویژه میلاد امام زمان (عج) -->
 
 <section class="light" id="noor">
   <div class="wrap">
 
     <div class="section-head">
-      <div class="over">LIGHT OF GUIDANCE</div>
+      <div class="over">THE LIGHT OF HOPE</div>
       <h2>نور هدایت</h2>
-      <p>در پرتو آیات قرآن و کلام پیامبر اکرم (ص)</p>
+      <p>به یاد حضرت ولی‌عصر، امام مهدی موعود (عج)</p>
     </div>
 
-    <div class="hadith-card">
+    <p class="noor-intro">
+      نیمه‌شعبان، یادآور میلاد آخرین حجت خدا و نویدبخش روزی است
+      که جهان از عدالت و مهربانی آکنده خواهد شد.
+      انتظار، تنها چشم‌به‌راه بودن نیست؛ عهدی برای پاکی، نیکی و آماده‌بودن است.
+    </p>
 
-      <div class="hadith-label" id="hadith-type">
-        حدیثی در شأن حضرت زهرا (س)
-      </div>
+    <div class="hadith-card">
+      <div class="hadith-label" id="hadith-type">بشارت پیامبر اکرم (ص) درباره امام مهدی (عج)</div>
 
       <div class="arabic" id="hadith-ar">
-        فَاطِمَةُ بَضْعَةٌ مِنِّي، فَمَنْ أَغْضَبَهَا أَغْضَبَنِي
+        لَوْ لَمْ يَبْقَ مِنَ الدُّنْيَا إِلَّا يَوْمٌ...
       </div>
 
       <div class="translation" id="hadith-fa">
-        فاطمه پاره تن من است؛ هر کس او را به خشم آورد، مرا به خشم آورده است.
+        اگر از عمر دنیا جز یک روز باقی نمانده باشد، خداوند آن روز را چنان طولانی می‌کند
+        تا مردی از خاندان من قیام کند و زمین را آکنده از عدل و داد سازد.
       </div>
 
       <div class="source" id="hadith-source">
-        منبع: صحیح بخاری، کتاب فضائل اصحاب النبی
+        منبع: کمال‌الدین و تمام‌النعمة، شیخ صدوق
       </div>
 
       <div class="hadith-actions">
-        <button class="small-btn" id="prev">مطلب قبلی</button>
-        <button class="btn" id="next">نور بعدی ✦</button>
+        <button class="small-btn" id="prev" type="button">مطلب قبلی</button>
+        <button class="btn" id="next" type="button">نور بعدی ✦</button>
+      </div>
+    </div>
+
+    <div class="section-head" style="margin:38px 0 18px">
+      <div class="over">NISF SHA'BAN</div>
+      <h2 style="font-size:23px">چند عمل سفارش‌شده در شب نیمه‌شعبان</h2>
+      <p>فرصتی برای دعا، عبادت و تازه‌کردن عهد با امام زمان (عج)</p>
+    </div>
+
+    <div class="noor-acts">
+      <div class="noor-act">
+        <span class="act-icon">🌙</span>
+        <h3>احیای شب</h3>
+        <p>بیدارماندن به اندازه توان، برای نماز، قرآن و دعا</p>
       </div>
 
+      <div class="noor-act">
+        <span class="act-icon">🤲</span>
+        <h3>دعا برای فرج</h3>
+        <p>دعا و طلب تعجیل در فرج حضرت ولی‌عصر (عج)</p>
+      </div>
+
+      <div class="noor-act">
+        <span class="act-icon">🕋</span>
+        <h3>زیارت امام حسین (ع)</h3>
+        <p>خواندن زیارت امام حسین (ع)، از نزدیک یا از راه دور</p>
+      </div>
+
+      <div class="noor-act">
+        <span class="act-icon">💧</span>
+        <h3>غسل و طهارت</h3>
+        <p>انجام غسل شب نیمه‌شعبان به نیت قربت</p>
+      </div>
     </div>
+
+    <div class="noor-dua">
+      اَللّهُمَّ عَجِّلْ لِوَلِیِّکَ الْفَرَج
+      <br>
+      خدایا، در فرج ولیّ خود تعجیل فرما.
+    </div>
+
   </div>
 </section>
 
@@ -1610,29 +1513,29 @@ mobileLinks.querySelectorAll('a').forEach(link=>{
 const items=[
 
   {
-    type:"آیه‌ای از قرآن کریم",
-    ar:"إِنَّا أَعْطَيْنَاكَ الْكَوْثَرَ",
-    fa:"ما به تو خیر فراوان عطا کردیم.",
-    src:"سوره مبارکه کوثر، آیه ۱"
+    type:"بشارت پیامبر اکرم (ص) درباره امام مهدی (عج)",
+    ar:"لَوْ لَمْ يَبْقَ مِنَ الدُّنْيَا إِلَّا يَوْمٌ...",
+    fa:"اگر از عمر دنیا جز یک روز باقی نمانده باشد، خداوند آن روز را چنان طولانی می‌کند تا مردی از خاندان من قیام کند و زمین را آکنده از عدل و داد سازد.",
+    src:"کمال‌الدین و تمام‌النعمة، شیخ صدوق"
   },
 
   {
-    type:"حدیث پیامبر اکرم (ص)",
-    ar:"فَاطِمَةُ بَضْعَةٌ مِنِّي، فَمَنْ أَغْضَبَهَا أَغْضَبَنِي",
-    fa:"فاطمه پاره تن من است؛ هر کس او را به خشم آورد، مرا به خشم آورده است.",
-    src:"صحیح بخاری، کتاب فضائل اصحاب النبی"
+    type:"حدیثی درباره امید به ظهور",
+    ar:"يَمْلَأُ الْأَرْضَ قِسْطًا وَعَدْلًا كَمَا مُلِئَتْ ظُلْمًا وَجَوْرًا",
+    fa:"زمین را سرشار از عدل و داد می‌کند، همان‌گونه که از ظلم و ستم پر شده باشد.",
+    src:"مضمون روایت‌های مربوط به قیام حضرت مهدی (عج)"
   },
 
   {
-    type:"حدیث پیامبر اکرم (ص)",
-    ar:"فَاطِمَةُ سَيِّدَةُ نِسَاءِ أَهْلِ الْجَنَّةِ",
-    fa:"فاطمه، سرور زنان اهل بهشت است.",
-    src:"صحیح بخاری، کتاب فضائل اصحاب النبی"
+    type:"یادآوری وظیفه منتظران",
+    ar:"اَللّهُمَّ عَجِّلْ لِوَلِيِّكَ الْفَرَج",
+    fa:"خدایا، در فرج ولیّ خود تعجیل فرما؛ و ما را از یاران و زمینه‌سازان ظهورش قرار بده.",
+    src:"دعای فرج"
   }
 
 ];
 
-let index=1;
+let index=0;
 
 function renderHadith(){
 
