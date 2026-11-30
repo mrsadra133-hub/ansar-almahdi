@@ -13,7 +13,6 @@
   font-weight:700;
   font-display:swap;
 }
-
 @font-face{
   font-family:IranNastaliq;
   src:url('assets/IranNastaliq.ttf') format('truetype');
@@ -27,13 +26,12 @@
   --red:#07966b;
   --gold:#d5b46a;
   --bg:#07110d;
-  --panel:#171315;
+  --panel:#101b15;
   --text:#f6f0ee;
   --muted:#aaa0a0;
 }
 
 html{scroll-behavior:smooth}
-
 body{
   margin:0;
   background:var(--bg);
@@ -41,18 +39,12 @@ body{
   font-family:Estedad,Tahoma,sans-serif;
   line-height:1.9;
 }
-
 button,a{font:inherit}
 button{cursor:pointer}
 a{color:inherit;text-decoration:none}
-
-.wrap{
-  width:min(1120px,92%);
-  margin:auto;
-}
+.wrap{width:min(1120px,92%);margin:auto}
 
 /* هدر */
-
 header{
   position:sticky;
   top:0;
@@ -61,7 +53,6 @@ header{
   border-bottom:1px solid #07966b38;
   backdrop-filter:blur(14px);
 }
-
 .nav{
   min-height:70px;
   display:flex;
@@ -69,7 +60,6 @@ header{
   justify-content:space-between;
   gap:15px;
 }
-
 .brand{
   display:flex;
   align-items:center;
@@ -77,13 +67,11 @@ header{
   font-weight:bold;
   font-size:14px;
 }
-
 .brand small{
   display:block;
   color:var(--muted);
   font-size:10px;
 }
-
 .seal{
   width:39px;
   height:39px;
@@ -94,15 +82,8 @@ header{
   color:#27c995;
   font-size:20px;
 }
-
-.links{
-  display:flex;
-  gap:24px;
-  font-size:13px;
-}
-
+.links{display:flex;gap:24px;font-size:13px}
 .links a:hover{color:#27c995}
-
 .menu-toggle{
   display:none;
   width:43px;
@@ -113,19 +94,16 @@ header{
   color:white;
   font-size:22px;
 }
-
 .mobile-links{
   display:none;
   flex-direction:column;
   padding:8px 4% 15px;
   border-top:1px solid #07966b30;
 }
-
 .mobile-links.open{display:flex}
 .mobile-links a{padding:10px;font-size:14px}
 
 /* صفحه اصلی */
-
 .hero{
   min-height:calc(100vh - 70px);
   display:flex;
@@ -135,18 +113,17 @@ header{
     radial-gradient(ellipse at center,#123b2d 0%,transparent 65%),
     linear-gradient(#0b1913,#07110d);
 }
-
 .hero-inner{
-  max-width:850px;
+  max-width:800px;
   margin:auto;
   padding:55px 0;
 }
-
-.bism{
-  font-size:24px;
-  margin-bottom:22px;
+.bism{font-size:24px;margin-bottom:22px}
+.eyebrow{
+  color:#27c995;
+  font-size:12px;
+  letter-spacing:2px;
 }
-
 .hero-title{
   font-family:IranNastaliq,serif;
   font-size:clamp(42px,8vw,76px);
@@ -155,7 +132,6 @@ header{
   margin:12px auto 18px;
   text-shadow:0 4px 24px #0008;
 }
-
 .pill{
   display:inline-block;
   border:1px solid #d5b46a99;
@@ -166,125 +142,12 @@ header{
   background:#ffffff08;
   letter-spacing:1px;
 }
-
-/* کادر معرفی */
-
-.welcome-card{
-  width:min(100%,800px);
-  margin:32px auto 28px;
-  padding:27px 32px;
-  text-align:right;
-  background:linear-gradient(145deg,#100d0f,#0b090b);
-  border:1px solid #59323a;
-  border-radius:22px;
-  box-shadow:0 16px 38px #0005;
+.hero p{
+  max-width:680px;
+  margin:20px auto 25px;
+  color:#e5eee8;
+  font-size:14px;
 }
-
-.welcome-card h2{
-  margin:0 0 16px;
-  padding-right:20px;
-  position:relative;
-  color:#e4c78c;
-  font-size:clamp(18px,2.7vw,25px);
-}
-
-.welcome-card h2::before{
-  content:"";
-  position:absolute;
-  right:0;
-  top:50%;
-  transform:translateY(-50%);
-  width:9px;
-  height:9px;
-  border-radius:50%;
-  background:#b91f3d;
-}
-
-.welcome-card p{
-  margin:0;
-  color:#d4cdd0;
-  font-size:clamp(14px,2vw,19px);
-  line-height:2.25;
-  text-align:justify;
-}
-
-/* اسلایدر صفحه اول */
-
-.hero-slider{
-  width:min(100%,800px);
-  margin:30px auto 28px;
-  padding:16px;
-  background:linear-gradient(145deg,#100d0f,#0b090b);
-  border:1px solid #59323a;
-  border-radius:22px;
-  box-shadow:0 16px 38px #0005;
-}
-
-.slider-frame{
-  width:100%;
-  aspect-ratio:16/9;
-  overflow:hidden;
-  border-radius:15px;
-  background:#100d0f;
-}
-
-.slider-frame img{
-  width:100%;
-  height:100%;
-  display:block;
-  object-fit:cover;
-  transition:opacity .25s ease;
-}
-
-.slider-controls{
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  padding:15px 5px 2px;
-}
-
-.slider-arrow{
-  width:58px;
-  height:58px;
-  display:grid;
-  place-items:center;
-  border:1px solid #8b3548;
-  border-radius:50%;
-  background:#170e12;
-  color:#fff;
-  font-family:Arial,sans-serif;
-  font-size:38px;
-  line-height:1;
-  transition:.2s;
-}
-
-.slider-arrow:hover{
-  background:#8d1e3a;
-  border-color:#bd526b;
-}
-
-.slider-dots{
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  gap:12px;
-}
-
-.slider-dot{
-  width:13px;
-  height:13px;
-  padding:0;
-  border:0;
-  border-radius:20px;
-  background:#57434a;
-  transition:.25s;
-}
-
-.slider-dot.active{
-  width:42px;
-  background:#b91f3d;
-}
-
 .btn{
   display:inline-flex;
   align-items:center;
@@ -297,9 +160,7 @@ header{
   color:white;
   font-size:13px;
 }
-
 .btn.ghost{background:transparent}
-
 .hero-actions{
   display:flex;
   gap:10px;
@@ -307,28 +168,126 @@ header{
   flex-wrap:wrap;
 }
 
+/* کارت معرفی صفحه اول */
+.welcome-card{
+  width:min(100%,760px);
+  margin:30px auto 28px;
+  padding:25px 30px 24px;
+  text-align:right;
+  background:linear-gradient(145deg,#142b20,#0b1912);
+  border:1px solid #176347;
+  border-radius:22px;
+  box-shadow:0 16px 38px #0005,inset 0 1px 0 #ffffff08;
+}
+.welcome-card h2{
+  margin:0 0 16px;
+  padding-right:19px;
+  position:relative;
+  color:#e4c78c;
+  font-size:clamp(18px,2.7vw,27px);
+}
+.welcome-card h2::before{
+  content:"";
+  position:absolute;
+  right:0;
+  top:50%;
+  transform:translateY(-50%);
+  width:9px;
+  height:9px;
+  border-radius:50%;
+  background:#07966b;
+}
+.welcome-card p{
+  max-width:none;
+  margin:0;
+  color:#dcebe2;
+  font-size:clamp(14px,2vw,19px);
+  line-height:2.25;
+  text-align:justify;
+}
+
+/* اسلایدر چهار تصویر */
+.hero-slider{
+  width:min(100%,760px);
+  margin:0 auto 25px;
+  padding:18px 20px 15px;
+  background:linear-gradient(145deg,#142b20,#0b1912);
+  border:1px solid #176347;
+  border-radius:22px;
+  box-shadow:0 14px 34px #0005;
+}
+.slider-frame{
+  width:100%;
+  height:clamp(210px,42vw,390px);
+  overflow:hidden;
+  border-radius:15px;
+  background:#10251a;
+}
+.slider-frame img{
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  transition:opacity .2s ease;
+}
+.slider-controls{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:15px;
+  padding:17px 5px 0;
+  direction:ltr;
+}
+.slider-arrow{
+  width:58px;
+  height:58px;
+  border-radius:50%;
+  border:1px solid #176347;
+  background:#10251a;
+  color:#fff;
+  font-size:37px;
+  line-height:1;
+  display:grid;
+  place-items:center;
+}
+.slider-arrow:active{transform:scale(.95)}
+.slider-dots{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:12px;
+  direction:ltr;
+}
+.slider-dot{
+  width:12px;
+  height:12px;
+  border:0;
+  border-radius:20px;
+  padding:0;
+  background:#28513f;
+  transition:width .2s,background .2s;
+}
+.slider-dot.active{
+  width:44px;
+  background:#07966b;
+}
+
 /* بخش‌های عمومی */
-
 section{padding:70px 0}
-
 .light{background:#101b15}
-
 .section-head{
   text-align:center;
   margin-bottom:32px;
 }
-
 .section-head .over{
   color:#21bd8a;
   font-size:11px;
   letter-spacing:2px;
 }
-
 .section-head h2{
   font-size:29px;
   margin:5px 0;
 }
-
 .section-head p{
   color:var(--muted);
   font-size:13px;
@@ -336,39 +295,19 @@ section{padding:70px 0}
 }
 
 /* نور هدایت */
-
 .hadith-card{
   max-width:790px;
   margin:auto;
   padding:30px;
   background:linear-gradient(135deg,#142b20,#101c15);
-  border:1px solid #07966b45;
+  border:1px solid #176347;
   border-radius:16px;
   text-align:center;
 }
-
-.hadith-label{
-  color:#21bd8a;
-  font-size:12px;
-}
-
-.arabic{
-  font-size:27px;
-  margin:15px 0;
-  line-height:2;
-}
-
-.translation{
-  font-size:14px;
-  color:#e9e4dc;
-}
-
-.source{
-  font-size:11px;
-  color:var(--muted);
-  margin-top:12px;
-}
-
+.hadith-label{color:#21bd8a;font-size:12px}
+.arabic{font-size:27px;margin:15px 0;line-height:2}
+.translation{font-size:14px;color:#e9e4dc}
+.source{font-size:11px;color:var(--muted);margin-top:12px}
 .hadith-actions{
   display:flex;
   justify-content:center;
@@ -376,19 +315,17 @@ section{padding:70px 0}
   margin-top:20px;
   flex-wrap:wrap;
 }
-
 .noor-intro{
   max-width:790px;
   margin:0 auto 22px;
   padding:18px 22px;
   text-align:center;
   color:#dcebe2;
-  background:#07966b12;
-  border:1px solid #07966b35;
+  background:#10251a;
+  border:1px solid #176347;
   border-radius:14px;
   font-size:14px;
 }
-
 .noor-acts{
   max-width:790px;
   margin:22px auto 0;
@@ -396,27 +333,23 @@ section{padding:70px 0}
   grid-template-columns:repeat(2,1fr);
   gap:12px;
 }
-
 .noor-act{
   padding:16px 18px;
-  border:1px solid #07966b35;
+  border:1px solid #176347;
   border-radius:12px;
   background:linear-gradient(145deg,#142b20,#101b15);
 }
-
 .noor-act strong{
   display:block;
   color:#27c995;
   font-size:14px;
 }
-
 .noor-act span{
   display:block;
   color:var(--muted);
   font-size:12px;
   margin-top:3px;
 }
-
 .noor-dua{
   margin:24px auto 0;
   text-align:center;
@@ -424,24 +357,21 @@ section{padding:70px 0}
   font-size:22px;
   direction:rtl;
 }
-
 .small-btn{
   min-height:44px;
   padding:8px 18px;
   border-radius:9px;
-  border:1px solid #07966b50;
-  background:#ffffff0a;
+  border:1px solid #176347;
+  background:#10251a;
   color:white;
 }
 
 /* مراسم */
-
 .event-grid{
   display:grid;
   grid-template-columns:repeat(2,1fr);
   gap:16px;
 }
-
 .event-card{
   width:100%;
   display:flex;
@@ -449,115 +379,86 @@ section{padding:70px 0}
   justify-content:space-between;
   text-align:right;
   padding:20px;
-  border:1px solid #493333;
+  border:1px solid #176347;
   border-radius:14px;
-  background:linear-gradient(145deg,#211719,#100d0e);
+  background:linear-gradient(145deg,#142b20,#0c1912);
   color:white;
   transition:background .2s ease,border-color .2s ease;
 }
-
 .event-card:hover{
-  background:linear-gradient(145deg,#2b1c1f,#171112);
-  border-color:#75464b;
+  background:linear-gradient(145deg,#19412e,#10251a);
+  border-color:#21bd8a;
 }
-
-.event-card h3{
-  margin:0;
-  font-size:19px;
-}
-
+.event-card h3{margin:0;font-size:19px}
 .event-card p{
   margin:4px 0 0;
   color:var(--muted);
   font-size:12px;
 }
-
 .event-icon{
   width:48px;
   height:48px;
   display:grid;
   place-items:center;
   border-radius:12px;
-  background:#382326;
-  color:#d8b9b9;
+  background:#123b2b;
+  color:#27c995;
   font-size:22px;
 }
-
-.archive{
-  display:none;
-  padding-top:30px;
-}
-
+.archive{display:none;padding-top:30px}
 .archive.active{display:block}
-
 .back{
   border:0;
   background:none;
   color:white;
   padding:10px 0;
 }
-
 .archive-title{
-  border-right:3px solid var(--red);
+  border-right:3px solid #07966b;
   padding-right:14px;
   margin:15px 0 25px;
 }
-
-.archive-title h2{
-  margin:0;
-  font-size:23px;
-}
-
+.archive-title h2{margin:0;font-size:23px}
 .archive-title p{
   margin:3px 0;
   color:var(--muted);
   font-size:12px;
 }
-
 .content-card{
-  background:var(--panel);
-  border:1px solid #07966b35;
+  background:linear-gradient(145deg,#142b20,#101b15);
+  border:1px solid #176347;
   border-radius:13px;
   padding:20px;
   margin:14px 0;
 }
-
-.content-card h3{
-  margin:0 0 5px;
-  font-size:16px;
-}
-
+.content-card h3{margin:0 0 5px;font-size:16px}
 .meta{
   font-size:12px;
   color:var(--muted);
   margin-bottom:14px;
 }
-
 .notice{
   color:var(--muted);
   font-size:13px;
-  background:#ffffff06;
-  border:1px dashed #07966b40;
+  background:#10251a;
+  border:1px dashed #176347;
   border-radius:10px;
   padding:16px;
   text-align:center;
 }
-
 .gallery{
   display:grid;
   grid-template-columns:repeat(3,1fr);
   gap:10px;
 }
-
 .gallery button{
   padding:0;
-  border:0;
+  border:1px solid #176347;
   border-radius:10px;
   overflow:hidden;
   aspect-ratio:4/3;
-  background:#111;
+  background:#10251a;
 }
-
 .gallery img{
   width:100%;
   height:100%;
@@ -565,17 +466,11 @@ section{padding:70px 0}
 }
 
 /* کارت نذورات */
-
 .donation-section{
   text-align:center;
-  background:
-    radial-gradient(ellipse at center,#12382b 0%,transparent 70%);
+  background:radial-gradient(ellipse at center,#12382b 0%,transparent 70%);
 }
-
-.donation-section .wrap{
-  width:min(1120px,96%);
-}
-
+.donation-section .wrap{width:min(1120px,96%)}
 .card-scene{
   width:100%;
   max-width:850px;
@@ -584,7 +479,6 @@ section{padding:70px 0}
   perspective:1500px;
   -webkit-perspective:1500px;
 }
-
 .bank-card{
   position:relative;
   width:100%;
@@ -594,11 +488,7 @@ section{padding:70px 0}
   transition:transform .85s cubic-bezier(.2,.7,.2,1);
   cursor:pointer;
 }
-
-.bank-card.flipped{
-  transform:rotateY(180deg);
-}
-
+.bank-card.flipped{transform:rotateY(180deg)}
 .card-face{
   position:absolute;
   inset:0;
@@ -607,47 +497,30 @@ section{padding:70px 0}
   border:1px solid #4e9a78;
   backface-visibility:hidden;
   -webkit-backface-visibility:hidden;
-  box-shadow:
-    0 25px 60px #000a,
-    0 0 24px #07966b25,
-    inset 0 1px 0 #ffffff28;
+  box-shadow:0 25px 60px #000a,0 0 24px #07966b25,inset 0 1px 0 #ffffff28;
 }
-
 .card-front{
   background:
     radial-gradient(ellipse at 90% 5%,#176347 0%,transparent 38%),
     radial-gradient(ellipse at 10% 100%,#103c2b 0%,transparent 55%),
     linear-gradient(135deg,#102c20,#174b35 48%,#0b1b13);
 }
-
-.card-front::before,
-.card-back::before{
+.card-front::before,.card-back::before{
   content:"";
   position:absolute;
   inset:0;
   pointer-events:none;
   opacity:.42;
-  background:
-    repeating-linear-gradient(
-      135deg,
-      transparent 0px,
-      transparent 8px,
-      #ffffff0b 9px,
-      transparent 10px
-    );
+  background:repeating-linear-gradient(135deg,transparent 0,transparent 8px,#ffffff0b 9px,transparent 10px);
 }
-
 .card-front::after{
   content:"";
   position:absolute;
   inset:0;
   border-radius:inherit;
   pointer-events:none;
-  background:
-    linear-gradient(115deg,transparent 15%,#ffffff0a 35%,transparent 55%),
-    radial-gradient(ellipse at 50% 0%,#42d6a016,transparent 65%);
+  background:linear-gradient(115deg,transparent 15%,#ffffff0a 35%,transparent 55%),radial-gradient(ellipse at 50% 0%,#42d6a016,transparent 65%);
 }
-
 .card-top-line{
   position:absolute;
   top:0;
@@ -658,7 +531,6 @@ section{padding:70px 0}
   border-bottom:1px solid #ffffff1b;
   z-index:1;
 }
-
 .magnetic-strip{
   position:absolute;
   top:9%;
@@ -671,7 +543,6 @@ section{padding:70px 0}
   box-shadow:0 5px 16px #0008;
   z-index:2;
 }
-
 .bank-name{
   position:absolute;
   top:31%;
@@ -683,7 +554,6 @@ section{padding:70px 0}
   letter-spacing:.5px;
   z-index:3;
 }
-
 .card-indicator{
   position:absolute;
   top:32%;
@@ -695,7 +565,6 @@ section{padding:70px 0}
   box-shadow:0 0 12px #18b98199;
   z-index:3;
 }
-
 .card-number-panel{
   position:absolute;
   top:44%;
@@ -712,14 +581,12 @@ section{padding:70px 0}
   justify-content:center;
   z-index:3;
 }
-
 .card-owner{
   color:var(--gold);
   font-size:clamp(13px,2.2vw,21px);
   font-weight:bold;
   margin-bottom:10px;
 }
-
 .card-number{
   direction:ltr;
   font-family:Arial,sans-serif;
@@ -730,14 +597,12 @@ section{padding:70px 0}
   text-shadow:0 2px 8px #ffffff20;
   white-space:nowrap;
 }
-
 .card-bottom{
   position:absolute;
   bottom:7%;
   right:6%;
   z-index:3;
 }
-
 .card-network{
   display:inline-block;
   padding:2px 11px;
@@ -750,14 +615,10 @@ section{padding:70px 0}
   letter-spacing:1px;
   background:#d3a34a10;
 }
-
 .card-back{
   transform:rotateY(180deg);
-  background:
-    radial-gradient(ellipse at 50% 100%,#176344,transparent 60%),
-    linear-gradient(135deg,#102c20,#175039,#0b1b13);
+  background:radial-gradient(ellipse at 50% 100%,#176344,transparent 60%),linear-gradient(135deg,#102c20,#175039,#0b1b13);
 }
-
 .back-title{
   position:absolute;
   top:13%;
@@ -768,7 +629,6 @@ section{padding:70px 0}
   text-align:right;
   z-index:2;
 }
-
 .back-magnetic{
   position:absolute;
   top:29%;
@@ -778,7 +638,6 @@ section{padding:70px 0}
   background:linear-gradient(180deg,#090909,#242222,#080808);
   z-index:2;
 }
-
 .back-signature{
   font-family:IranNastaliq,serif;
   font-size:clamp(30px,4.8vw,52px);
@@ -800,7 +659,6 @@ section{padding:70px 0}
   color:#f0dfc0;
   z-index:3;
 }
-
 .back-description{
   position:absolute;
   bottom:9%;
@@ -811,17 +669,14 @@ section{padding:70px 0}
   text-align:center;
   z-index:2;
 }
-
-.donation-actions{
+  .donation-actions{
   width:min(540px,100%);
   margin:14px auto 0;
   display:grid;
   grid-template-columns:1fr 1fr;
   gap:12px;
 }
-
-.copy-card-number,
-.flip-hint{
+.copy-card-number,.flip-hint{
   width:100%;
   min-height:58px;
   display:flex;
@@ -835,33 +690,26 @@ section{padding:70px 0}
   font-weight:bold;
   transition:.2s;
 }
-
 .copy-card-number{
   color:white;
   background:linear-gradient(135deg,#16ad7b,#07885e 60%,#075c40);
   border:1px solid #5ce0b2;
   box-shadow:0 9px 26px #07966b40;
 }
-
 .flip-hint{
   color:#eee;
-  background:linear-gradient(135deg,#14251b,#101a14);
-  border:1px solid #ffffff22;
+  background:linear-gradient(135deg,#142b20,#101b15);
+  border:1px solid #176347;
 }
-
-.copy-card-number:active,
-.flip-hint:active{transform:scale(.97)}
-
+.copy-card-number:active,.flip-hint:active{transform:scale(.97)}
 .action-dot{
   width:8px;
   height:8px;
   border-radius:50%;
   flex:none;
 }
-
 .copy-dot{background:white}
 .flip-dot{background:var(--gold)}
-
 .copy-feedback{
   min-height:25px;
   margin-top:8px;
@@ -870,178 +718,120 @@ section{padding:70px 0}
 }
 
 /* اطلاعیه */
-
 .last-notice{
-  background:linear-gradient(135deg,#142b20,#151112);
-  border:1px solid #07966b70;
+  background:linear-gradient(135deg,#142b20,#101b15);
+  border:1px solid #176347;
   border-radius:18px;
   padding:30px;
 }
-
-.notice-kicker{
-  color:#21bd8a;
-  font-size:11px;
-}
-
-.last-notice h2{
-  margin:5px 0 18px;
-  font-size:28px;
-}
-
-.notice-event{
-  font-size:20px;
-  font-weight:bold;
-  margin-bottom:18px;
-}
-
+.notice-kicker{color:#21bd8a;font-size:11px}
+.last-notice h2{margin:5px 0 18px;font-size:28px}
+.notice-event{font-size:20px;font-weight:bold;margin-bottom:18px}
 .notice-details{
   display:grid;
   grid-template-columns:1fr 1fr;
   gap:12px;
 }
-
 .notice-detail{
-  background:#ffffff0d;
-  border:1px solid #ffffff20;
+  background:#10251a;
+  border:1px solid #176347;
   border-radius:11px;
   padding:13px;
   font-size:14px;
 }
-
 .notice-detail strong{
   display:block;
   color:#21bd8a;
   font-size:12px;
 }
-
 .notice-invite{
-  border-top:1px solid #07966b40;
+  border-top:1px solid #176347;
   padding-top:15px;
   margin-top:20px;
   font-size:14px;
 }
 
 /* پاورقی */
-
 footer{
-  border-top:1px solid #07966b40;
+  border-top:1px solid #176347;
   padding:28px 0 35px;
   text-align:center;
   color:var(--muted);
   font-size:12px;
 }
-
 footer strong{color:white}
 
-/* گالری */
-
+/* نمایش تصویر بزرگ */
 .lightbox{
   position:fixed;
   inset:0;
   z-index:50;
-  background:#000e;
+  background:#06140eef;
   display:none;
   align-items:center;
   justify-content:center;
   padding:16px;
 }
-
 .lightbox.open{display:flex}
-
 .lightbox img{
   max-width:95vw;
   max-height:85vh;
   border-radius:8px;
 }
-
 .close{
   position:absolute;
   top:15px;
   left:16px;
   width:44px;
   height:44px;
-  border:1px solid #ffffff55;
+  border:1px solid #176347;
   color:white;
-  background:#111b;
+  background:#10251a;
   border-radius:50%;
   font-size:22px;
 }
 
 /* موبایل */
-
 @media(max-width:700px){
   .links{display:none}
   .menu-toggle{display:block}
   .event-grid{grid-template-columns:1fr}
 }
-
 @media(max-width:560px){
   section{padding:52px 0}
   .section-head h2{font-size:24px}
-
-  .hero-inner{padding:42px 0}
-  .bism{font-size:21px}
-
+  .hero-inner{padding:38px 0}
+  .bism{font-size:19px}
   .welcome-card{
-    padding:21px 19px;
-    margin:25px auto 22px;
-    border-radius:17px;
-  }
-
-  .welcome-card p{
-    line-height:2.15;
-    font-size:14px;
-  }
-
-  .hero-slider{
-    padding:10px;
+    padding:19px 17px;
     margin:22px auto;
-    border-radius:17px;
+    border-radius:16px;
   }
-
-  .slider-frame{border-radius:11px}
-
-  .slider-controls{padding:12px 2px 2px}
-
-  .slider-arrow{
-    width:46px;
-    height:46px;
-    font-size:31px;
+  .welcome-card p{font-size:13px;line-height:2.1}
+  .hero-slider{
+    padding:12px;
+    border-radius:16px;
   }
-
-  .slider-dots{gap:8px}
-
-  .slider-dot{
-    width:10px;
-    height:10px;
-  }
-
-  .slider-dot.active{width:31px}
-
+  .slider-frame{height:220px;border-radius:11px}
+  .slider-arrow{width:45px;height:45px;font-size:29px}
+  .slider-dot{width:9px;height:9px}
+  .slider-dot.active{width:30px}
   .card-scene{
     width:100%;
     aspect-ratio:1.586 / 1;
     margin-top:24px;
   }
-
   .card-face{border-radius:14px}
   .card-number-panel{border-radius:10px}
   .card-owner{margin-bottom:5px}
   .card-number{letter-spacing:1px}
-
-  .donation-actions{
-    gap:9px;
-    margin-top:12px;
-  }
-
-  .copy-card-number,
-  .flip-hint{
+  .donation-actions{gap:9px;margin-top:12px}
+  .copy-card-number,.flip-hint{
     min-height:54px;
     padding:9px 6px;
     gap:6px;
     font-size:12px;
   }
-
   .notice-details{grid-template-columns:1fr}
   .last-notice{padding:22px 18px}
   .gallery{grid-template-columns:repeat(2,1fr)}
@@ -1051,7 +841,6 @@ footer strong{color:white}
 }
 
 /* پخش‌کننده شناور */
-
 .madahi-player{
   direction:rtl;
   display:flex;
@@ -1068,12 +857,10 @@ footer strong{color:white}
   padding:5px 7px;
   border:1px solid #176347;
   border-radius:40px;
-  background:rgba(13,9,11,.97);
-  box-shadow:0 6px 18px #0009,inset 0 0 14px #260b12;
+  background:rgba(13,20,15,.97);
+  box-shadow:0 6px 18px #0009,inset 0 0 14px #0b2418;
   backdrop-filter:blur(10px);
-  -webkit-backdrop-filter:blur(10px);
 }
-
 .madahi-controls{
   direction:ltr;
   display:flex;
@@ -1081,7 +868,6 @@ footer strong{color:white}
   gap:4px;
   flex-shrink:0;
 }
-
 .madahi-btn{
   width:27px;
   height:27px;
@@ -1094,24 +880,14 @@ footer strong{color:white}
   font-family:Arial,sans-serif;
   font-size:12px;
   line-height:1;
-  cursor:pointer;
 }
-
-.madahi-btn:active{transform:scale(.94)}
-
 .madahi-btn.play{
   width:34px;
   height:34px;
   background:#0aa875;
   font-size:17px;
-  box-shadow:0 4px 12px #0aa87540;
 }
-
-.madahi-btn:disabled{
-  opacity:.42;
-  cursor:not-allowed;
-}
-
+.madahi-btn:disabled{opacity:.42}
 .madahi-title{
   color:#e4d19a;
   font-size:11px;
@@ -1123,7 +899,6 @@ footer strong{color:white}
   overflow:hidden;
   text-overflow:ellipsis;
 }
-
 .madahi-player audio{display:none}
 
 @media(max-width:600px){
@@ -1136,21 +911,9 @@ footer strong{color:white}
     gap:5px;
     border-radius:32px;
   }
-
   .madahi-controls{gap:3px}
-
-  .madahi-btn{
-    width:23px;
-    height:23px;
-    font-size:10px;
-  }
-
-  .madahi-btn.play{
-    width:30px;
-    height:30px;
-    font-size:15px;
-  }
-
+  .madahi-btn{width:23px;height:23px;font-size:10px}
+  .madahi-btn.play{width:30px;height:30px;font-size:15px}
   .madahi-title{font-size:10px}
 }
 
@@ -1164,8 +927,6 @@ footer strong{color:white}
 </head>
 
 <body>
-
-<!-- هدر -->
 
 <header>
   <div class="wrap nav">
@@ -1199,7 +960,6 @@ footer strong{color:white}
 <main>
 
 <!-- صفحه اصلی -->
-
 <section class="hero" id="home">
   <div class="wrap hero-inner">
 
@@ -1209,58 +969,42 @@ footer strong{color:white}
 
     <div class="pill">تأسیس ۱۴۰۴</div>
 
-    <!-- کادر معرفی -->
-
     <div class="welcome-card">
       <h2>به محفل انصارالمهدی خوش آمدید</h2>
-
       <p>
         اینجا گرد هم می‌آییم تا در پناه یاد اهل‌بیت علیهم‌السلام،
         دل‌هایمان را به چراغ محبت روشن کنیم؛ به امید طلوع خورشید عدالت،
-        حضرت مهدی موعود عجل‌الله تعالی فرجه‌الشریف.
-        در آستانه نیمه‌شعبان، میلاد فرخنده امام زمان (عج) را گرامی می‌داریم
-        و با دل‌هایی سرشار از امید، عهد می‌بندیم که در مسیر انتظار،
-        مهربانی، معرفت و نیکی گام برداریم.
+        حضرت مهدی موعود عجل‌الله تعالی فرجه‌الشریف. در آستانه نیمه‌شعبان،
+        میلاد فرخنده امام زمان (عج) را گرامی می‌داریم و با دل‌هایی
+        سرشار از امید، عهد می‌بندیم که در مسیر انتظار، مهربانی،
+        معرفت و نیکی گام برداریم.
       </p>
     </div>
 
-    <!-- اسلایدر چهار تصویر -->
-
     <div class="hero-slider">
-
       <div class="slider-frame">
-        <img
-          id="heroSlideImage"
-          src="assets/hero-slide-1.jpg"
-          alt="تصویر اول هیئت"
-          fetchpriority="high"
-        >
+        <img id="heroSlide" src="assets/hero-01.jpg"
+          alt="تصاویر هیئت انصارالمهدی">
       </div>
 
       <div class="slider-controls">
+        <button class="slider-arrow" id="slidePrev"
+          aria-label="تصویر قبلی">‹</button>
 
-        <button id="heroPrev" class="slider-arrow"
-          type="button" aria-label="تصویر قبلی">‹</button>
-
-        <div class="slider-dots" aria-label="انتخاب تصویر">
-          <button class="slider-dot active" data-slide="0"
-            aria-label="تصویر اول"></button>
-          <button class="slider-dot" data-slide="1"
-            aria-label="تصویر دوم"></button>
-          <button class="slider-dot" data-slide="2"
-            aria-label="تصویر سوم"></button>
-          <button class="slider-dot" data-slide="3"
-            aria-label="تصویر چهارم"></button>
+        <div class="slider-dots" id="sliderDots">
+          <button class="slider-dot active" aria-label="تصویر اول"></button>
+          <button class="slider-dot" aria-label="تصویر دوم"></button>
+          <button class="slider-dot" aria-label="تصویر سوم"></button>
+          <button class="slider-dot" aria-label="تصویر چهارم"></button>
         </div>
 
-        <button id="heroNext" class="slider-arrow"
-          type="button" aria-label="تصویر بعدی">›</button>
-
+        <button class="slider-arrow" id="slideNext"
+          aria-label="تصویر بعدی">›</button>
       </div>
     </div>
 
     <div class="hero-actions">
-      <a class="btn" href="#events">مشاهده آرشیو مراسم</a>
+      <a class="btn" href="#events">مشاهده مراسم</a>
       <a class="btn ghost" href="#noor">نور هدایت</a>
     </div>
 
@@ -1268,10 +1012,8 @@ footer strong{color:white}
 </section>
 
 <!-- نور هدایت -->
-
 <section class="light" id="noor">
   <div class="wrap">
-
     <div class="section-head">
       <div class="over">LIGHT OF GUIDANCE</div>
       <h2>نور هدایت</h2>
@@ -1291,7 +1033,7 @@ footer strong{color:white}
         برترین اعمال امت من، انتظار فرج است.
       </div>
       <div class="source" id="hadith-source">
-        منبع: بحارالأنوار، جلد ۵۲ (نقل روایت)
+        منبع: بحارالأنوار، جلد ۵۲
       </div>
       <div class="hadith-actions">
         <button class="small-btn" id="prev">مطلب قبلی</button>
@@ -1314,7 +1056,7 @@ footer strong{color:white}
       </div>
       <div class="noor-act">
         <strong>غسل و استغفار</strong>
-        <span>برای آغاز این شب پرفضیلت با طهارت</span>
+        <span>برای آغاز این شب با طهارت</span>
       </div>
     </div>
 
@@ -1323,18 +1065,15 @@ footer strong{color:white}
 </section>
 
 <!-- مراسم -->
-
 <section id="events">
   <div class="wrap">
-
     <div class="section-head">
       <div class="over">GATHERINGS & ARCHIVE</div>
-      <h2>مراسم ها</h2>
+      <h2>مراسم</h2>
       <p>گزارش‌ها، صوت‌ها و تصاویر مجالس هیئت انصارالمهدی</p>
     </div>
 
     <div class="event-grid">
-
       <button class="event-card" type="button" onclick="openArchive()">
         <span>
           <h3>دهه دوم فاطمیه</h3>
@@ -1342,14 +1081,10 @@ footer strong{color:white}
         </span>
         <span class="event-icon">🥀</span>
       </button>
-
     </div>
 
     <div class="archive" id="archive">
-
-      <button class="back" onclick="closeArchive()">
-        ← بازگشت به فهرست مراسم
-      </button>
+      <button class="back" onclick="closeArchive()">← بازگشت به فهرست مراسم</button>
 
       <div class="archive-title">
         <h2>گزارش مراسم عزاداری دهه دوم فاطمیه</h2>
@@ -1394,34 +1129,27 @@ footer strong{color:white}
           <button onclick="showImage(0)">
             <img src="assets/gallery-01.jpg" alt="تصویر اول" loading="lazy">
           </button>
-
           <button onclick="showImage(1)">
             <img src="assets/gallery-02.jpg" alt="تصویر دوم" loading="lazy">
           </button>
-
           <button onclick="showImage(2)">
             <img src="assets/gallery-03.jpg" alt="تصویر سوم" loading="lazy">
           </button>
-
           <button onclick="showImage(3)">
             <img src="assets/gallery-04.jpg" alt="تصویر چهارم" loading="lazy">
           </button>
-
           <button onclick="showImage(4)">
             <img src="assets/gallery-05.jpg" alt="تصویر پنجم" loading="lazy">
           </button>
         </div>
       </div>
-
     </div>
   </div>
 </section>
 
-<!-- کارت نذورات -->
-
+<!-- نذورات -->
 <section class="donation-section" id="donations">
   <div class="wrap">
-
     <div class="section-head">
       <div class="over">SUPPORT THE HEYAT</div>
       <h2>مشارکت در نذورات هیئت</h2>
@@ -1429,18 +1157,13 @@ footer strong{color:white}
     </div>
 
     <div class="card-scene">
-
       <div class="bank-card" id="bankCard"
-        role="button"
-        tabindex="0"
-        aria-label="چرخاندن کارت نذورات"
-        aria-pressed="false">
+        role="button" tabindex="0"
+        aria-label="چرخاندن کارت نذورات" aria-pressed="false">
 
         <div class="card-face card-front">
-
           <div class="card-top-line"></div>
           <div class="magnetic-strip"></div>
-
           <div class="bank-name">Dey Bank</div>
           <div class="card-indicator"></div>
 
@@ -1448,71 +1171,52 @@ footer strong{color:white}
             <div class="card-owner">محسن زنگنه</div>
             <div class="card-number">5029&nbsp; 3815&nbsp; 4843&nbsp; 1303</div>
           </div>
-
         </div>
 
         <div class="card-face card-back">
-
           <div class="back-title">Dey Bank | بانک دی</div>
           <div class="back-magnetic"></div>
-
-          <div class="back-signature">
-            جهت برپایی مجالس مهدوی
-          </div>
-
+          <div class="back-signature">برای برپایی مجلس مهدوی</div>
           <div class="back-description">
-            کارت بانکی بانک دی
-            <br>
+            کارت بانکی بانک دی<br>
             سپاس از همراهی و نذورات شما
           </div>
-
         </div>
-
       </div>
     </div>
 
     <div class="donation-actions">
-
       <button class="copy-card-number" id="copyCardNumber">
         <span class="action-dot copy-dot"></span>
         <span>کپی شماره کارت</span>
       </button>
-
       <button class="flip-hint" id="flipHint">
         <span class="action-dot flip-dot"></span>
         <span>چرخش کارت</span>
       </button>
-
     </div>
 
     <div class="copy-feedback" id="copyFeedback" role="status"></div>
-
   </div>
 </section>
 
-<!-- آخرین اطلاعیه -->
-
+<!-- اطلاعیه -->
 <section id="last-notice">
   <div class="wrap">
-
     <div class="last-notice">
-
       <div class="notice-kicker">LATEST ANNOUNCEMENT</div>
       <h2>اطلاع‌رسانی آخرین مراسم</h2>
       <div class="notice-event">عزاداری دهه دوم فاطمیه</div>
 
       <div class="notice-details">
-
         <div class="notice-detail">
           <strong>مکان برگزاری</strong>
           مدرسه مفید، دوره اول، قیطریه
         </div>
-
         <div class="notice-detail">
           <strong>زمان برگزاری</strong>
           از نماز مغرب و عشاء
         </div>
-
       </div>
 
       <p class="notice-invite">
@@ -1520,14 +1224,11 @@ footer strong{color:white}
         <br>
         <strong>منتظر قدوم گرم شما هستیم.</strong>
       </p>
-
     </div>
   </div>
 </section>
 
 </main>
-
-<!-- پاورقی -->
 
 <footer>
   <div class="wrap">
@@ -1536,343 +1237,240 @@ footer strong{color:white}
   </div>
 </footer>
 
-<!-- پخش‌کننده شناور مداحی -->
-
+<!-- پخش‌کننده مداحی -->
 <div class="madahi-player" aria-label="پخش مداحی‌های هیئت">
   <div class="madahi-controls">
-    <button class="madahi-btn" id="madahi-prev" type="button"
-      aria-label="مداحی قبلی" title="مداحی قبلی">|◀</button>
-
-    <button class="madahi-btn play" id="madahi-play" type="button"
-      aria-label="پخش" title="پخش">▶</button>
-
-    <button class="madahi-btn" id="madahi-next" type="button"
-      aria-label="مداحی بعدی" title="مداحی بعدی">▶|</button>
+    <button class="madahi-btn" id="madahi-prev" type="button">|◀</button>
+    <button class="madahi-btn play" id="madahi-play" type="button">▶</button>
+    <button class="madahi-btn" id="madahi-next" type="button">▶|</button>
   </div>
-
   <div class="madahi-title" id="madahi-title">عهدی با مهدی</div>
-
   <audio id="madahi-audio" preload="metadata">
     <source src="assets/Ahd_Ba_Mahdi.mp3" type="audio/mpeg">
-    مرورگر شما از پخش صوت پشتیبانی نمی‌کند.
   </audio>
 </div>
 
 <!-- نمایش تصویر بزرگ -->
-
 <div class="lightbox" id="lightbox" onclick="hideImage()">
-  <button class="close"
-    onclick="event.stopPropagation();hideImage()">×</button>
+  <button class="close" onclick="event.stopPropagation();hideImage()">×</button>
   <img id="lightbox-img" src="" alt="تصویر بزرگ‌شده">
 </div>
 
 <script>
 
 /* اسلایدر صفحه اول */
-
-const heroSlides = [
-  'assets/hero-slide-1.jpg',
-  'assets/hero-slide-2.jpg',
-  'assets/hero-slide-3.jpg',
-  'assets/hero-slide-4.jpg'
+const heroPictures=[
+  'assets/hero-01.jpg',
+  'assets/hero-02.jpg',
+  'assets/hero-03.jpg',
+  'assets/hero-04.jpg'
 ];
 
-let heroSlideIndex = 0;
+let heroIndex=0;
+const heroSlide=document.getElementById('heroSlide');
+const sliderDots=[...document.querySelectorAll('.slider-dot')];
 
-const heroSlideImage = document.getElementById('heroSlideImage');
-const heroDots = document.querySelectorAll('.slider-dot');
-
-function showHeroSlide(index){
-
-  heroSlideIndex = (index + heroSlides.length) % heroSlides.length;
-
-  heroSlideImage.style.opacity = '0';
+function renderHeroSlide(){
+  heroSlide.style.opacity='0';
 
   setTimeout(()=>{
-
-    heroSlideImage.src = heroSlides[heroSlideIndex];
-
-    heroSlideImage.onload = () => {
-      heroSlideImage.style.opacity = '1';
-    };
-
-    heroSlideImage.onerror = () => {
-      heroSlideImage.style.opacity = '1';
-      console.error('تصویر پیدا نشد:',heroSlides[heroSlideIndex]);
-    };
-
+    heroSlide.src=heroPictures[heroIndex];
+    heroSlide.style.opacity='1';
   },150);
 
-  heroDots.forEach((dot,i)=>{
-    dot.classList.toggle('active',i===heroSlideIndex);
+  sliderDots.forEach((dot,i)=>{
+    dot.classList.toggle('active',i===heroIndex);
   });
-
 }
 
-document.getElementById('heroPrev').addEventListener('click',()=>{
-  showHeroSlide(heroSlideIndex-1);
-});
+function changeHeroSlide(step){
+  heroIndex=(heroIndex+step+heroPictures.length)%heroPictures.length;
+  renderHeroSlide();
+}
 
-document.getElementById('heroNext').addEventListener('click',()=>{
-  showHeroSlide(heroSlideIndex+1);
-});
+document.getElementById('slidePrev').addEventListener('click',()=>changeHeroSlide(-1));
+document.getElementById('slideNext').addEventListener('click',()=>changeHeroSlide(1));
 
-heroDots.forEach(dot=>{
+sliderDots.forEach((dot,i)=>{
   dot.addEventListener('click',()=>{
-    showHeroSlide(Number(dot.dataset.slide));
+    heroIndex=i;
+    renderHeroSlide();
   });
 });
 
 
 /* پخش‌کننده مداحی */
+const madahiAudio=document.getElementById('madahi-audio');
+const madahiPlay=document.getElementById('madahi-play');
+const madahiPrev=document.getElementById('madahi-prev');
+const madahiNext=document.getElementById('madahi-next');
+const madahiTitle=document.getElementById('madahi-title');
 
-const madahiAudio = document.getElementById('madahi-audio');
-const madahiPlay = document.getElementById('madahi-play');
-const madahiPrev = document.getElementById('madahi-prev');
-const madahiNext = document.getElementById('madahi-next');
-const madahiTitle = document.getElementById('madahi-title');
-
-const madahiTracks = [
-  { title: 'عهدی با مهدی', src: 'assets/Ahd_Ba_Mahdi.mp3' },
-  { title: 'بی‌قرار', src: 'assets/Bi_Gharar.mp3' }
+const madahiTracks=[
+  {title:'عهدی با مهدی',src:'assets/Ahd_Ba_Mahdi.mp3'},
+  {title:'بی‌قرار',src:'assets/Bi_Gharar.mp3'}
 ];
 
-let madahiIndex = 0;
+let madahiIndex=0;
 
 function loadMadahi(index,autoplay=false){
-
-  madahiIndex = (index + madahiTracks.length) % madahiTracks.length;
-
+  madahiIndex=(index+madahiTracks.length)%madahiTracks.length;
   madahiAudio.pause();
-  madahiAudio.src = madahiTracks[madahiIndex].src;
+  madahiAudio.src=madahiTracks[madahiIndex].src;
   madahiAudio.load();
-
-  madahiTitle.textContent = madahiTracks[madahiIndex].title;
+  madahiTitle.textContent=madahiTracks[madahiIndex].title;
   updateMadahiButton();
-
-  if(autoplay) madahiAudio.play().catch(()=>{});
-
+  if(autoplay)madahiAudio.play().catch(()=>{});
 }
 
 function updateMadahiButton(){
-
-  const playing = !madahiAudio.paused;
-
-  madahiPlay.textContent = playing ? 'Ⅱ' : '▶';
-  madahiPlay.setAttribute('aria-label',playing?'توقف':'پخش');
-  madahiPlay.title = playing ? 'توقف' : 'پخش';
-
+  const playing=!madahiAudio.paused;
+  madahiPlay.textContent=playing?'Ⅱ':'▶';
 }
 
 madahiPlay.addEventListener('click',async()=>{
-
   if(madahiAudio.paused){
-
-    try{
-      await madahiAudio.play();
-    }catch(error){
-      madahiPlay.title = 'پخش فایل ممکن نشد';
-    }
-
+    try{await madahiAudio.play();}
+    catch(error){}
   }else{
-
     madahiAudio.pause();
-
   }
-
   updateMadahiButton();
-
 });
 
-madahiPrev.addEventListener('click',()=>{
-  loadMadahi(madahiIndex-1,true);
-});
-
-madahiNext.addEventListener('click',()=>{
-  loadMadahi(madahiIndex+1,true);
-});
-
+madahiPrev.addEventListener('click',()=>loadMadahi(madahiIndex-1,true));
+madahiNext.addEventListener('click',()=>loadMadahi(madahiIndex+1,true));
 madahiAudio.addEventListener('play',updateMadahiButton);
 madahiAudio.addEventListener('pause',updateMadahiButton);
-
-madahiAudio.addEventListener('ended',()=>{
-  loadMadahi(madahiIndex+1,true);
-});
+madahiAudio.addEventListener('ended',()=>loadMadahi(madahiIndex+1,true));
 
 
 /* منوی موبایل */
-
-const menuToggle = document.getElementById('menuToggle');
-const mobileLinks = document.getElementById('mobileLinks');
+const menuToggle=document.getElementById('menuToggle');
+const mobileLinks=document.getElementById('mobileLinks');
 
 menuToggle.addEventListener('click',()=>{
-
-  const open = mobileLinks.classList.toggle('open');
-
+  const open=mobileLinks.classList.toggle('open');
   menuToggle.setAttribute('aria-expanded',open);
-  menuToggle.textContent = open ? '×' : '☰';
-
+  menuToggle.textContent=open?'×':'☰';
 });
 
 mobileLinks.querySelectorAll('a').forEach(link=>{
-
   link.addEventListener('click',()=>{
-
     mobileLinks.classList.remove('open');
     menuToggle.setAttribute('aria-expanded','false');
     menuToggle.textContent='☰';
-
   });
-
 });
 
 
 /* نور هدایت */
-
 const items=[
   {
-    type:"حدیثی درباره انتظار فرج",
-    ar:"أَفْضَلُ أَعْمَالِ أُمَّتِي انْتِظَارُ الْفَرَجِ",
-    fa:"برترین اعمال امت من، انتظار فرج است.",
-    src:"بحارالأنوار، جلد ۵۲ (نقل روایت)"
+    type:'حدیثی درباره انتظار فرج',
+    ar:'أَفْضَلُ أَعْمَالِ أُمَّتِي انْتِظَارُ الْفَرَجِ',
+    fa:'برترین اعمال امت من، انتظار فرج است.',
+    src:'بحارالأنوار، جلد ۵۲'
   },
   {
-    type:"آیه‌ای درباره وعده الهی",
-    ar:"وَنُرِيدُ أَنْ نَمُنَّ عَلَى الَّذِينَ اسْتُضْعِفُوا فِي الْأَرْضِ",
-    fa:"و اراده کرده‌ایم بر کسانی که در زمین ناتوان شمرده شده‌اند، منت نهیم.",
-    src:"سوره قصص، آیه ۵"
+    type:'آیه‌ای درباره وعده الهی',
+    ar:'وَنُرِيدُ أَنْ نَمُنَّ عَلَى الَّذِينَ اسْتُضْعِفُوا فِي الْأَرْضِ',
+    fa:'و اراده کرده‌ایم بر کسانی که در زمین ناتوان شمرده شده‌اند، منت نهیم.',
+    src:'سوره قصص، آیه ۵'
   },
   {
-    type:"یادآوری عهد با امام زمان (عج)",
-    ar:"اللَّهُمَّ عَجِّلْ لِوَلِيِّكَ الْفَرَجَ",
-    fa:"خدایا، در فرج ولیّ خود تعجیل فرما.",
-    src:"دعای فرج"
+    type:'یادآوری عهد با امام زمان (عج)',
+    ar:'اللَّهُمَّ عَجِّلْ لِوَلِيِّكَ الْفَرَجَ',
+    fa:'خدایا، در فرج ولیّ خود تعجیل فرما.',
+    src:'دعای فرج'
   }
 ];
 
 let index=0;
 
 function renderHadith(){
-
   const item=items[index];
-
   document.getElementById('hadith-type').textContent=item.type;
   document.getElementById('hadith-ar').textContent=item.ar;
   document.getElementById('hadith-fa').textContent=item.fa;
   document.getElementById('hadith-source').textContent='منبع: '+item.src;
-
 }
 
 document.getElementById('next').onclick=()=>{
-
   index=(index+1)%items.length;
   renderHadith();
-
 };
 
 document.getElementById('prev').onclick=()=>{
-
   index=(index-1+items.length)%items.length;
   renderHadith();
-
 };
 
 
 /* آرشیو */
-
 const archive=document.getElementById('archive');
 
 function openArchive(){
-
   archive.classList.add('active');
   archive.scrollIntoView({behavior:'smooth'});
-
 }
 
 function closeArchive(){
-
   archive.classList.remove('active');
   document.getElementById('events').scrollIntoView({behavior:'smooth'});
-
 }
 
 
-/* چرخش سه‌بعدی کارت */
-
+/* چرخش کارت */
 const bankCard=document.getElementById('bankCard');
 const flipHint=document.getElementById('flipHint');
 
 function flipCard(){
-
   const flipped=bankCard.classList.toggle('flipped');
-
   bankCard.setAttribute('aria-pressed',String(flipped));
-
 }
 
 bankCard.addEventListener('click',flipCard);
 
 bankCard.addEventListener('keydown',event=>{
-
-  if(event.key==='Enter' || event.key===' '){
-
+  if(event.key==='Enter'||event.key===' '){
     event.preventDefault();
     flipCard();
-
   }
-
 });
 
 flipHint.addEventListener('click',flipCard);
 
 
 /* کپی شماره کارت */
-
 const cardNumber='5029381548431303';
 
 document.getElementById('copyCardNumber').addEventListener('click',async()=>{
-
   const feedback=document.getElementById('copyFeedback');
 
   try{
-
-    if(navigator.clipboard && window.isSecureContext){
-
+    if(navigator.clipboard&&window.isSecureContext){
       await navigator.clipboard.writeText(cardNumber);
-
     }else{
-
       const temp=document.createElement('textarea');
-
       temp.value=cardNumber;
       temp.style.position='fixed';
       temp.style.opacity='0';
-
       document.body.appendChild(temp);
-
       temp.select();
-
       const success=document.execCommand('copy');
-
       temp.remove();
-
       if(!success)throw new Error('Copy failed');
-
     }
 
     feedback.textContent='شماره کارت با موفقیت کپی شد.';
-
   }catch(error){
-
     feedback.textContent='شماره کارت: ۵۰۲۹ ۳۸۱۵ ۴۸۴۳ ۱۳۰۳';
-
   }
-
 });
 
 
 /* گالری */
-
 const pics=[
   'assets/gallery-01.jpg',
   'assets/gallery-02.jpg',
@@ -1885,26 +1483,18 @@ const lightbox=document.getElementById('lightbox');
 const lightboxImg=document.getElementById('lightbox-img');
 
 function showImage(i){
-
   lightboxImg.src=pics[i];
   lightbox.classList.add('open');
   document.body.style.overflow='hidden';
-
 }
 
 function hideImage(){
-
   lightbox.classList.remove('open');
   document.body.style.overflow='';
-
 }
 
 document.addEventListener('keydown',event=>{
-
-  if(event.key==='Escape'){
-    hideImage();
-  }
-
+  if(event.key==='Escape')hideImage();
 });
 
 </script>
