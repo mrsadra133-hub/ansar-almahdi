@@ -137,7 +137,7 @@ header{
 }
 
 .hero-inner{
-  max-width:800px;
+  max-width:850px;
   margin:auto;
   padding:55px 0;
 }
@@ -145,12 +145,6 @@ header{
 .bism{
   font-size:24px;
   margin-bottom:22px;
-}
-
-.eyebrow{
-  color:#27c995;
-  font-size:12px;
-  letter-spacing:2px;
 }
 
 .hero-title{
@@ -173,11 +167,122 @@ header{
   letter-spacing:1px;
 }
 
-.hero p{
-  max-width:680px;
-  margin:20px auto 25px;
-  color:#e5eee8;
-  font-size:14px;
+/* کادر معرفی */
+
+.welcome-card{
+  width:min(100%,800px);
+  margin:32px auto 28px;
+  padding:27px 32px;
+  text-align:right;
+  background:linear-gradient(145deg,#100d0f,#0b090b);
+  border:1px solid #59323a;
+  border-radius:22px;
+  box-shadow:0 16px 38px #0005;
+}
+
+.welcome-card h2{
+  margin:0 0 16px;
+  padding-right:20px;
+  position:relative;
+  color:#e4c78c;
+  font-size:clamp(18px,2.7vw,25px);
+}
+
+.welcome-card h2::before{
+  content:"";
+  position:absolute;
+  right:0;
+  top:50%;
+  transform:translateY(-50%);
+  width:9px;
+  height:9px;
+  border-radius:50%;
+  background:#b91f3d;
+}
+
+.welcome-card p{
+  margin:0;
+  color:#d4cdd0;
+  font-size:clamp(14px,2vw,19px);
+  line-height:2.25;
+  text-align:justify;
+}
+
+/* اسلایدر صفحه اول */
+
+.hero-slider{
+  width:min(100%,800px);
+  margin:30px auto 28px;
+  padding:16px;
+  background:linear-gradient(145deg,#100d0f,#0b090b);
+  border:1px solid #59323a;
+  border-radius:22px;
+  box-shadow:0 16px 38px #0005;
+}
+
+.slider-frame{
+  width:100%;
+  aspect-ratio:16/9;
+  overflow:hidden;
+  border-radius:15px;
+  background:#100d0f;
+}
+
+.slider-frame img{
+  width:100%;
+  height:100%;
+  display:block;
+  object-fit:cover;
+  transition:opacity .25s ease;
+}
+
+.slider-controls{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:15px 5px 2px;
+}
+
+.slider-arrow{
+  width:58px;
+  height:58px;
+  display:grid;
+  place-items:center;
+  border:1px solid #8b3548;
+  border-radius:50%;
+  background:#170e12;
+  color:#fff;
+  font-family:Arial,sans-serif;
+  font-size:38px;
+  line-height:1;
+  transition:.2s;
+}
+
+.slider-arrow:hover{
+  background:#8d1e3a;
+  border-color:#bd526b;
+}
+
+.slider-dots{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:12px;
+}
+
+.slider-dot{
+  width:13px;
+  height:13px;
+  padding:0;
+  border:0;
+  border-radius:20px;
+  background:#57434a;
+  transition:.25s;
+}
+
+.slider-dot.active{
+  width:42px;
+  background:#b91f3d;
 }
 
 .btn{
@@ -283,6 +388,7 @@ section{padding:70px 0}
   border-radius:14px;
   font-size:14px;
 }
+
 .noor-acts{
   max-width:790px;
   margin:22px auto 0;
@@ -290,14 +396,27 @@ section{padding:70px 0}
   grid-template-columns:repeat(2,1fr);
   gap:12px;
 }
+
 .noor-act{
   padding:16px 18px;
   border:1px solid #07966b35;
   border-radius:12px;
   background:linear-gradient(145deg,#142b20,#101b15);
 }
-.noor-act strong{display:block;color:#27c995;font-size:14px}
-.noor-act span{display:block;color:var(--muted);font-size:12px;margin-top:3px}
+
+.noor-act strong{
+  display:block;
+  color:#27c995;
+  font-size:14px;
+}
+
+.noor-act span{
+  display:block;
+  color:var(--muted);
+  font-size:12px;
+  margin-top:3px;
+}
+
 .noor-dua{
   margin:24px auto 0;
   text-align:center;
@@ -305,7 +424,6 @@ section{padding:70px 0}
   font-size:22px;
   direction:rtl;
 }
-@media(max-width:560px){.noor-acts{grid-template-columns:1fr}.noor-intro{padding:15px;font-size:13px}}
 
 .small-btn{
   min-height:44px;
@@ -547,12 +665,7 @@ section{padding:70px 0}
   left:0;
   right:0;
   height:17%;
-  background:linear-gradient(
-    180deg,
-    #292727,
-    #080808 45%,
-    #151414
-  );
+  background:linear-gradient(180deg,#292727,#080808 45%,#151414);
   border-top:1px solid #ffffff18;
   border-bottom:1px solid #ffffff12;
   box-shadow:0 5px 16px #0008;
@@ -590,12 +703,9 @@ section{padding:70px 0}
   right:6%;
   height:40%;
   border-radius:16px;
-  background:
-    linear-gradient(135deg,#0b1d14,#103522 55%,#091810);
+  background:linear-gradient(135deg,#0b1d14,#103522 55%,#091810);
   border:1px solid #16845b45;
-  box-shadow:
-    inset 0 2px 10px #0007,
-    0 4px 14px #0003;
+  box-shadow:inset 0 2px 10px #0007,0 4px 14px #0003;
   display:flex;
   flex-direction:column;
   align-items:center;
@@ -740,9 +850,7 @@ section{padding:70px 0}
 }
 
 .copy-card-number:active,
-.flip-hint:active{
-  transform:scale(.97);
-}
+.flip-hint:active{transform:scale(.97)}
 
 .action-dot{
   width:8px;
@@ -871,6 +979,45 @@ footer strong{color:white}
   section{padding:52px 0}
   .section-head h2{font-size:24px}
 
+  .hero-inner{padding:42px 0}
+  .bism{font-size:21px}
+
+  .welcome-card{
+    padding:21px 19px;
+    margin:25px auto 22px;
+    border-radius:17px;
+  }
+
+  .welcome-card p{
+    line-height:2.15;
+    font-size:14px;
+  }
+
+  .hero-slider{
+    padding:10px;
+    margin:22px auto;
+    border-radius:17px;
+  }
+
+  .slider-frame{border-radius:11px}
+
+  .slider-controls{padding:12px 2px 2px}
+
+  .slider-arrow{
+    width:46px;
+    height:46px;
+    font-size:31px;
+  }
+
+  .slider-dots{gap:8px}
+
+  .slider-dot{
+    width:10px;
+    height:10px;
+  }
+
+  .slider-dot.active{width:31px}
+
   .card-scene{
     width:100%;
     aspect-ratio:1.586 / 1;
@@ -899,6 +1046,8 @@ footer strong{color:white}
   .last-notice{padding:22px 18px}
   .gallery{grid-template-columns:repeat(2,1fr)}
   .arabic{font-size:23px}
+  .noor-acts{grid-template-columns:1fr}
+  .noor-intro{padding:15px;font-size:13px}
 }
 
 /* پخش‌کننده شناور */
@@ -1011,7 +1160,6 @@ footer strong{color:white}
     transition:none!important;
   }
 }
-
 </style>
 </head>
 
@@ -1061,14 +1209,55 @@ footer strong{color:white}
 
     <div class="pill">تأسیس ۱۴۰۴</div>
 
-    <p>
-      اینجا گرد هم می‌آییم تا در پناه یاد اهل‌بیت علیهم‌السلام،
-      دل‌هایمان را به چراغ محبت روشن کنیم؛ به امید طلوع خورشید عدالت،
-      حضرت مهدی موعود عجل‌الله تعالی فرجه‌الشریف.
-      در آستانه نیمه‌شعبان، میلاد فرخنده امام زمان (عج) را گرامی می‌داریم
-      و با دل‌هایی سرشار از امید، عهد می‌بندیم که در مسیر انتظار،
-      مهربانی، معرفت و نیکی گام برداریم.
-    </p>
+    <!-- کادر معرفی -->
+
+    <div class="welcome-card">
+      <h2>به محفل انصارالمهدی خوش آمدید</h2>
+
+      <p>
+        اینجا گرد هم می‌آییم تا در پناه یاد اهل‌بیت علیهم‌السلام،
+        دل‌هایمان را به چراغ محبت روشن کنیم؛ به امید طلوع خورشید عدالت،
+        حضرت مهدی موعود عجل‌الله تعالی فرجه‌الشریف.
+        در آستانه نیمه‌شعبان، میلاد فرخنده امام زمان (عج) را گرامی می‌داریم
+        و با دل‌هایی سرشار از امید، عهد می‌بندیم که در مسیر انتظار،
+        مهربانی، معرفت و نیکی گام برداریم.
+      </p>
+    </div>
+
+    <!-- اسلایدر چهار تصویر -->
+
+    <div class="hero-slider">
+
+      <div class="slider-frame">
+        <img
+          id="heroSlideImage"
+          src="assets/hero-slide-1.jpg"
+          alt="تصویر اول هیئت"
+          fetchpriority="high"
+        >
+      </div>
+
+      <div class="slider-controls">
+
+        <button id="heroPrev" class="slider-arrow"
+          type="button" aria-label="تصویر قبلی">‹</button>
+
+        <div class="slider-dots" aria-label="انتخاب تصویر">
+          <button class="slider-dot active" data-slide="0"
+            aria-label="تصویر اول"></button>
+          <button class="slider-dot" data-slide="1"
+            aria-label="تصویر دوم"></button>
+          <button class="slider-dot" data-slide="2"
+            aria-label="تصویر سوم"></button>
+          <button class="slider-dot" data-slide="3"
+            aria-label="تصویر چهارم"></button>
+        </div>
+
+        <button id="heroNext" class="slider-arrow"
+          type="button" aria-label="تصویر بعدی">›</button>
+
+      </div>
+    </div>
 
     <div class="hero-actions">
       <a class="btn" href="#events">مشاهده آرشیو مراسم</a>
@@ -1111,10 +1300,22 @@ footer strong{color:white}
     </div>
 
     <div class="noor-acts">
-      <div class="noor-act"><strong>احیای شب نیمه‌شعبان</strong><span>با دعا، عبادت و یاد خدا</span></div>
-      <div class="noor-act"><strong>دعای فرج</strong><span>تجدید عهد و دعا برای ظهور</span></div>
-      <div class="noor-act"><strong>زیارت امام حسین (ع)</strong><span>از راه دور یا نزدیک</span></div>
-      <div class="noor-act"><strong>غسل و استغفار</strong><span>برای آغاز این شب پرفضیلت با طهارت</span></div>
+      <div class="noor-act">
+        <strong>احیای شب نیمه‌شعبان</strong>
+        <span>با دعا، عبادت و یاد خدا</span>
+      </div>
+      <div class="noor-act">
+        <strong>دعای فرج</strong>
+        <span>تجدید عهد و دعا برای ظهور</span>
+      </div>
+      <div class="noor-act">
+        <strong>زیارت امام حسین (ع)</strong>
+        <span>از راه دور یا نزدیک</span>
+      </div>
+      <div class="noor-act">
+        <strong>غسل و استغفار</strong>
+        <span>برای آغاز این شب پرفضیلت با طهارت</span>
+      </div>
     </div>
 
     <div class="noor-dua">اللَّهُمَّ عَجِّلْ لِوَلِيِّكَ الْفَرَج</div>
@@ -1128,7 +1329,7 @@ footer strong{color:white}
 
     <div class="section-head">
       <div class="over">GATHERINGS & ARCHIVE</div>
-      <h2>مراسم عزاداری</h2>
+      <h2>مراسم ها</h2>
       <p>گزارش‌ها، صوت‌ها و تصاویر مجالس هیئت انصارالمهدی</p>
     </div>
 
@@ -1339,11 +1540,18 @@ footer strong{color:white}
 
 <div class="madahi-player" aria-label="پخش مداحی‌های هیئت">
   <div class="madahi-controls">
-    <button class="madahi-btn" id="madahi-prev" type="button" aria-label="مداحی قبلی" title="مداحی قبلی">|◀</button>
-    <button class="madahi-btn play" id="madahi-play" type="button" aria-label="پخش" title="پخش">▶</button>
-    <button class="madahi-btn" id="madahi-next" type="button" aria-label="مداحی بعدی" title="مداحی بعدی">▶|</button>
+    <button class="madahi-btn" id="madahi-prev" type="button"
+      aria-label="مداحی قبلی" title="مداحی قبلی">|◀</button>
+
+    <button class="madahi-btn play" id="madahi-play" type="button"
+      aria-label="پخش" title="پخش">▶</button>
+
+    <button class="madahi-btn" id="madahi-next" type="button"
+      aria-label="مداحی بعدی" title="مداحی بعدی">▶|</button>
   </div>
+
   <div class="madahi-title" id="madahi-title">عهدی با مهدی</div>
+
   <audio id="madahi-audio" preload="metadata">
     <source src="assets/Ahd_Ba_Mahdi.mp3" type="audio/mpeg">
     مرورگر شما از پخش صوت پشتیبانی نمی‌کند.
@@ -1360,6 +1568,62 @@ footer strong{color:white}
 
 <script>
 
+/* اسلایدر صفحه اول */
+
+const heroSlides = [
+  'assets/hero-slide-1.jpg',
+  'assets/hero-slide-2.jpg',
+  'assets/hero-slide-3.jpg',
+  'assets/hero-slide-4.jpg'
+];
+
+let heroSlideIndex = 0;
+
+const heroSlideImage = document.getElementById('heroSlideImage');
+const heroDots = document.querySelectorAll('.slider-dot');
+
+function showHeroSlide(index){
+
+  heroSlideIndex = (index + heroSlides.length) % heroSlides.length;
+
+  heroSlideImage.style.opacity = '0';
+
+  setTimeout(()=>{
+
+    heroSlideImage.src = heroSlides[heroSlideIndex];
+
+    heroSlideImage.onload = () => {
+      heroSlideImage.style.opacity = '1';
+    };
+
+    heroSlideImage.onerror = () => {
+      heroSlideImage.style.opacity = '1';
+      console.error('تصویر پیدا نشد:',heroSlides[heroSlideIndex]);
+    };
+
+  },150);
+
+  heroDots.forEach((dot,i)=>{
+    dot.classList.toggle('active',i===heroSlideIndex);
+  });
+
+}
+
+document.getElementById('heroPrev').addEventListener('click',()=>{
+  showHeroSlide(heroSlideIndex-1);
+});
+
+document.getElementById('heroNext').addEventListener('click',()=>{
+  showHeroSlide(heroSlideIndex+1);
+});
+
+heroDots.forEach(dot=>{
+  dot.addEventListener('click',()=>{
+    showHeroSlide(Number(dot.dataset.slide));
+  });
+});
+
+
 /* پخش‌کننده مداحی */
 
 const madahiAudio = document.getElementById('madahi-audio');
@@ -1372,40 +1636,68 @@ const madahiTracks = [
   { title: 'عهدی با مهدی', src: 'assets/Ahd_Ba_Mahdi.mp3' },
   { title: 'بی‌قرار', src: 'assets/Bi_Gharar.mp3' }
 ];
+
 let madahiIndex = 0;
 
-function loadMadahi(index, autoplay=false){
+function loadMadahi(index,autoplay=false){
+
   madahiIndex = (index + madahiTracks.length) % madahiTracks.length;
+
   madahiAudio.pause();
   madahiAudio.src = madahiTracks[madahiIndex].src;
   madahiAudio.load();
+
   madahiTitle.textContent = madahiTracks[madahiIndex].title;
   updateMadahiButton();
+
   if(autoplay) madahiAudio.play().catch(()=>{});
+
 }
 
 function updateMadahiButton(){
+
   const playing = !madahiAudio.paused;
+
   madahiPlay.textContent = playing ? 'Ⅱ' : '▶';
-  madahiPlay.setAttribute('aria-label', playing ? 'توقف' : 'پخش');
+  madahiPlay.setAttribute('aria-label',playing?'توقف':'پخش');
   madahiPlay.title = playing ? 'توقف' : 'پخش';
+
 }
 
-madahiPlay.addEventListener('click', async () => {
+madahiPlay.addEventListener('click',async()=>{
+
   if(madahiAudio.paused){
-    try{ await madahiAudio.play(); }
-    catch(error){ madahiPlay.title = 'پخش فایل ممکن نشد'; }
+
+    try{
+      await madahiAudio.play();
+    }catch(error){
+      madahiPlay.title = 'پخش فایل ممکن نشد';
+    }
+
   }else{
+
     madahiAudio.pause();
+
   }
+
   updateMadahiButton();
+
 });
 
-madahiPrev.addEventListener('click', () => loadMadahi(madahiIndex - 1, true));
-madahiNext.addEventListener('click', () => loadMadahi(madahiIndex + 1, true));
-madahiAudio.addEventListener('play', updateMadahiButton);
-madahiAudio.addEventListener('pause', updateMadahiButton);
-madahiAudio.addEventListener('ended', () => loadMadahi(madahiIndex + 1, true));
+madahiPrev.addEventListener('click',()=>{
+  loadMadahi(madahiIndex-1,true);
+});
+
+madahiNext.addEventListener('click',()=>{
+  loadMadahi(madahiIndex+1,true);
+});
+
+madahiAudio.addEventListener('play',updateMadahiButton);
+madahiAudio.addEventListener('pause',updateMadahiButton);
+
+madahiAudio.addEventListener('ended',()=>{
+  loadMadahi(madahiIndex+1,true);
+});
 
 
 /* منوی موبایل */
